@@ -1,0 +1,69 @@
+:root {
+  --accent: #D42F4C;
+  --text: #1C1B1D;
+  --secondary: #6C6A6E;
+  --background: #FFFFFF;
+  --panel: #F6F4F2;
+  --separator: #E7E4E1;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #FF7A85;
+    --text: #F2F1F3;
+    --secondary: #9C9AA0;
+    --background: #161517;
+    --panel: #1F1E21;
+    --separator: #353438;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+header { margin-bottom: 40px; }
+
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: var(--text); text-decoration: none; font-weight: 650; font-size: 20px;
+}
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 21px; margin: 40px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+p, ul, ol { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+.lead { font-size: 19px; color: var(--secondary); }
+.small { font-size: 15px; color: var(--secondary); }
+a { color: var(--accent); }
+
+.hero { text-align: left; }
+.hero img.icon { width: 112px; height: 112px; border-radius: 26px; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(212, 47, 76, 0.22); }
+
+.cards { display: grid; gap: 12px; margin: 28px 0; }
+@media (min-width: 620px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { background: var(--panel); border-radius: 14px; padding: 16px 18px; }
+.card h3 { margin-top: 0; }
+.card p { margin: 0; color: var(--secondary); font-size: 16px; }
+
+.badge {
+  display: inline-block; padding: 4px 10px; border-radius: 999px;
+  background: var(--panel); color: var(--secondary); font-size: 14px; font-weight: 600;
+}
+
+.contact { margin: 24px 0 0; padding: 16px 0; border-top: 1px solid var(--separator); border-bottom: 1px solid var(--separator); }
+.contact a { font-weight: 600; text-decoration: none; }
+
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--separator); color: var(--secondary); font-size: 15px; }
+footer a { color: var(--secondary); margin-right: 16px; }
