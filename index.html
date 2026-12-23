@@ -20,8 +20,8 @@
 <link rel="icon" href="img/icon-512.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="style.css?v=mcp2">
+<link rel="stylesheet" href="landing.css?v=mail3">
 </head>
 <body class="landing">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -36,7 +36,7 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="img/icon-512.png" alt="" width="34" height="34">Sendwell</a>
     <nav aria-label="Hauptmenü"><a href="#funktionen">Funktionen</a><a href="#claude">KI-Anbindung</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a></nav>
-    <div class="switch" role="group" aria-label="Sprache"><span lang="de" aria-current="true" aria-label="Deutsch">DE</span><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
+    <div class="switch" role="group" aria-label="Sprache"><span lang="de" aria-current="true" aria-label="Deutsch">DE</span><a href="en/?v=mail3" lang="en" hreflang="en" aria-label="English">EN</a></div>
     <a class="btn small" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a>
     <details class="menu"><summary>Menü</summary><div><a href="#funktionen">Funktionen</a><a href="#claude">KI-Anbindung</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a></div></details>
   </div>
@@ -45,14 +45,15 @@
   <div class="wrap stage">
     <div class="pitch">
       <h1>Alle Postfächer. <br>Eine ruhige Inbox.</h1>
-      <p>Sendwell ist die Mail-App für Selbstständige und alle mit mehreren Mailadressen, auf iPhone und Mac.</p>
-      <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a><a class="more" href="#app">App ansehen</a></p>
+      <p>Sendwell bündelt deine Postfächer auf iPhone und Mac. Am Mac kannst du mit deinem eigenen KI-Abo Mails finden. Mit Pro kannst du sie auch sortieren und Antworten entwerfen lassen. Den Versand gibst du selbst frei.</p>
+      <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a><a class="more" href="#claude">So funktioniert MCP</a></p>
       <p class="soon">Bald im App Store.</p>
     </div>
     <div class="pile" aria-hidden="true">
       <div class="inbox-preview"><div class="inbox-title">Posteingang</div>
         <div class="preview-message"><div class="envelope-meta"><b>Lena M.</b><time>09:12</time></div><strong>Anfrage für ein Angebot</strong><p>Könnten Sie im April starten? Die Einrichtung würden wir gern mit Ihnen besprechen.</p></div>
         <div class="preview-message"><div class="envelope-meta"><b>Jonas K.</b><time>08:47</time></div><strong>Frage zur Rechnung</strong><p>Könnten Sie unsere Bestellnummer ergänzen?</p></div>
+        <div class="preview-message mobile-message"><div class="envelope-meta"><b>Mira S.</b><span>Gestern</span></div><strong>Termin am Freitag</strong><p>Passt dir der Termin um zehn Uhr?</p></div>
       </div>
       <svg class="lip" viewBox="0 0 620 96" preserveAspectRatio="none"><path d="M-2000 0H96q24 0 36 20l26 44q14 22 40 22H422q26 0 40-22l26-44q12-20 36-20H2620v96H-2000z"/></svg>
     </div>
@@ -133,8 +134,8 @@
 
 <section id="claude" class="night">
   <div class="wrap">
-    <h2>Deine KI darf nur, was du ihr erlaubst.</h2>
-    <p class="intro">Mit Claude, ChatGPT und anderen KI-Apps auf deinem Mac, die MCP unterstützen. Die Rechte legst du für jedes Postfach fest.</p>
+    <h2>Frag deine KI nach der Mail, auf die du noch antworten wolltest.</h2>
+    <p class="intro">Über MCP verbindest du deine KI-App auf dem Mac mit Sendwell. Free erlaubt Lesezugriff. Mit Pro kann deine KI zum Beispiel eine Kundenanfrage finden, eine Antwort vorbereiten und sie nach deiner Freigabe senden. Du legst die Rechte pro Postfach fest. Gmail ist von dieser Anbindung ausgenommen.</p>
     <div class="duo">
       <div>
         <table class="rights">
@@ -203,7 +204,7 @@
         <tr><th scope="row">Mails</th><td>letzte 90 Tage</td><td>alle, Zeitraum frei wählbar</td></tr>
         <tr><th scope="row">Antworten, Signaturen, Wiedervorlagen</th><td>ja</td><td>ja</td></tr>
         <tr><th scope="row">Kalender und Teamkalender</th><td class="none">nein</td><td>ja</td></tr>
-        <tr><th scope="row">Deine eigene KI</th><td>darf lesen</td><td>darf alles, was du freigibst</td></tr>
+        <tr><th scope="row">Eigene KI über MCP</th><td>Mails lesen</td><td>auch sortieren, entwerfen und nach Freigabe senden</td></tr>
         <tr><th scope="row">Versand in der KI-App bestätigen</th><td class="none">nein</td><td>ja, wenn die App das unterstützt</td></tr>
       </tbody>
     </table>
@@ -239,7 +240,7 @@
     <p>© 2026 FiVo GbR. Claude ist eine Marke von Anthropic, ChatGPT eine Marke von OpenAI. Gmail ist eine Marke von Google LLC.</p>
   </div>
 </footer>
-<script src="demo.js" defer></script>
+<script src="demo.js?v=mail3" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "902b2b3b7b0042868b82868c5c92287b"}'></script>
 </body>
 </html>
