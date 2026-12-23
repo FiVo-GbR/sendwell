@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/">
 <link rel="icon" href="../img/icon-512.png" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preload" href="../fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../landing.css">
 </head>
@@ -32,29 +32,28 @@
   <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" fill="#fff" fill-opacity=".5"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/></symbol>
 </svg>
 
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../img/icon-512.png" alt="" width="34" height="34">Sendwell</a>
+    <nav aria-label="Main menu"><a href="#features">Features</a><a href="#claude">AI connection</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#questions">Questions</a></nav>
+    <a class="switch" href="../" lang="de" hreflang="de"><span class="long">Deutsch</span><span class="short" aria-hidden="true">DE</span></a>
+    <a class="btn small" href="mailto:info@fivo-consulting.com?subject=Try%20Sendwell">Join the test</a>
+    <details class="menu"><summary>Menu</summary><div><a href="#features">Features</a><a href="#claude">AI connection</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#questions">Questions</a></div></details>
+  </div>
+</header>
 <div class="hero">
-  <header class="top wrap">
-    <a class="brand" href="./"><img src="../img/icon-512.png" alt="" width="38" height="38">Sendwell</a>
-    <nav aria-label="Page">
-      <a href="#features">Features</a><a href="#claude">AI</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#questions">Questions</a><a href="../" lang="de" hreflang="de">Deutsch</a>
-    </nav>
-    <details class="menu">
-      <summary>Menu</summary>
-      <div><a href="#features">Features</a><a href="#claude">AI</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#questions">Questions</a><a href="../" lang="de" hreflang="de">Deutsch</a></div>
-    </details>
-  </header>
   <div class="wrap stage">
     <div class="pitch">
       <h1>All your mailboxes. <br>One calm inbox.</h1>
-      <p>Sendwell is a mail app for iPhone and Mac. It collects the emails from all your accounts in one inbox. If you like, your AI app helps you sort and reply, but only where you allow it.</p>
+      <p>Sendwell is the mail app for the self-employed, small teams and anyone with several email addresses. Customer enquiries, invoices and private mail arrive in one inbox, on iPhone and Mac. If you like, your AI app helps out, but only where you allow it.</p>
       <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Try%20Sendwell">Join the test</a><a class="more" href="#app">See the app</a></p>
       <p class="soon">Coming soon to the App Store. Free with up to two mailboxes.</p>
     </div>
     <div class="pile" aria-hidden="true">
       <div class="letter l1"><svg style="color:#24A86B"><use href="#stamp"/></svg><b>Dad</b><span>Photos from the weekend</span></div>
-      <div class="letter l2"><svg style="color:#2F66E0"><use href="#stamp"/></svg><b>Jonas K.</b><span>Login no longer works</span></div>
+      <div class="letter l2"><svg style="color:#2F66E0"><use href="#stamp"/></svg><b>Jonas K.</b><span>Question about the invoice</span></div>
       <div class="letter l3"><svg style="color:#8A4BE0"><use href="#stamp"/></svg><b>Tax office</b><span>Documents for the quarter</span></div>
-      <div class="letter l4"><svg style="color:#D42F4C"><use href="#stamp"/></svg><b>Lena M.</b><span>Quote for the spring project</span><i></i><i></i><i></i></div>
+      <div class="letter l4"><svg style="color:#D42F4C"><use href="#stamp"/></svg><b>Lena M.</b><span>Request for a quote</span><i></i><i></i><i></i></div>
       <svg class="lip" viewBox="0 0 620 96" preserveAspectRatio="none"><path d="M-2000 0H96q24 0 36 20l26 44q14 22 40 22H422q26 0 40-22l26-44q12-20 36-20H2620v96H-2000z"/></svg>
     </div>
   </div>
@@ -70,16 +69,16 @@
       <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="boxes" role="group" aria-label="Choose a mailbox">
         <button type="button" data-box="" aria-pressed="true"><i style="background:var(--text)"></i>All mailboxes<span>2</span></button>
-        <button type="button" data-box="v" aria-pressed="false"><i style="background:#E8365A"></i>Sales<span>1</span></button>
-        <button type="button" data-box="s" aria-pressed="false"><i style="background:#4A7CF0"></i>Support<span>1</span></button>
+        <button type="button" data-box="v" aria-pressed="false"><i style="background:#E8365A"></i>Customers<span>1</span></button>
+        <button type="button" data-box="s" aria-pressed="false"><i style="background:#4A7CF0"></i>Invoices<span>1</span></button>
         <button type="button" data-box="p" aria-pressed="false"><i style="background:#24A86B"></i>Private</button>
       </div>
     </div>
     <div class="list">
       <h3>Inbox</h3>
       <p class="sub" id="demo-box">All mailboxes</p>
-      <button type="button" class="mail new" data-box="v" data-mail="1" aria-pressed="true"><span class="av" style="--h:350">LM</span><b>Lena M.</b><time><i style="background:#E8365A"></i>09:12</time><strong>Quote for the spring project</strong><small>Thank you for your quote. Two questions: is the …</small></button>
-      <button type="button" class="mail new" data-box="s" data-mail="2" aria-pressed="false"><span class="av" style="--h:220">JK</span><b>Jonas K.</b><time><i style="background:#4A7CF0"></i>08:47</time><strong>Login no longer works</strong><small>Since the update I can’t sign in any more …</small></button>
+      <button type="button" class="mail new" data-box="v" data-mail="1" aria-pressed="true"><span class="av" style="--h:350">LM</span><b>Lena M.</b><time><i style="background:#E8365A"></i>09:12</time><strong>Request for a quote</strong><small>We are planning a new project for the spring …</small></button>
+      <button type="button" class="mail new" data-box="s" data-mail="2" aria-pressed="false"><span class="av" style="--h:220">JK</span><b>Jonas K.</b><time><i style="background:#4A7CF0"></i>08:47</time><strong>Question about the invoice</strong><small>The last invoice is still missing our …</small></button>
       <button type="button" class="mail" data-box="p" data-mail="3" aria-pressed="false"><span class="av" style="--h:150">PA</span><b>Dad</b><time><i style="background:#24A86B"></i>Yesterday</time><strong>Photos from the weekend</strong><small>Here are the pictures from our trip, the best …</small></button>
       <button type="button" class="mail" data-box="v" data-mail="4" aria-pressed="false"><span class="av" style="--h:30">ST</span><b>Tax office</b><time><i style="background:#E8365A"></i>Mon</time><strong>Documents for the quarter</strong><small>Please send us the receipts by Friday …</small></button>
       <p class="bundle"><b>Newsletters</b> 6</p>
@@ -87,10 +86,10 @@
     </div>
     <div class="read" aria-live="polite">
       <button type="button" class="back">Back to the inbox</button>
-      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>To Sales</p><h3>Quote for the spring project</h3><p class="meta">Lena M., today at 09:12</p><p>Hi everyone,</p><p>thank you for your quote. Two questions: is the setup included in the price, and could you start in April?</p><p>Best regards<br>Lena</p></article>
-      <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>To Support</p><h3>Login no longer works</h3><p class="meta">Jonas K., today at 08:47</p><p>Good morning,</p><p>since the update I can’t sign in any more. After I enter my password, the app goes back to the start page. What can I do?</p><p>Thanks and regards<br>Jonas</p></article>
+      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>To Customers</p><h3>Request for a quote</h3><p class="meta">Lena M., today at 09:12</p><p>Hello,</p><p>we are planning a new project for the spring and would like a quote. Could you start in April, and is the setup included in the price?</p><p>Best regards<br>Lena</p></article>
+      <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>To Invoices</p><h3>Question about the invoice</h3><p class="meta">Jonas K., today at 08:47</p><p>Good morning,</p><p>the last invoice is still missing our order number. Could you add it and send the invoice again?</p><p>Thanks and regards<br>Jonas</p></article>
       <article data-mail="3" hidden><p class="to"><i style="background:#24A86B"></i>To Private</p><h3>Photos from the weekend</h3><p class="meta">Dad, yesterday at 18:20</p><p>Here are the pictures from our trip, the best ones first. Pick one for the hallway and I’ll have it printed.</p><p>See you on Sunday<br>Dad</p></article>
-      <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>To Sales</p><h3>Documents for the quarter</h3><p class="meta">Tax office, Monday at 11:05</p><p>Hello,</p><p>please send us the receipts for the current quarter by Friday. One email with everything is fine.</p><p>Kind regards</p></article>
+      <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>To Customers</p><h3>Documents for the quarter</h3><p class="meta">Tax office, Monday at 11:05</p><p>Hello,</p><p>please send us the receipts for the current quarter by Friday. One email with everything is fine.</p><p>Kind regards</p></article>
     </div>
   </div>
   <p class="caption">Simplified view with made-up emails.</p>
@@ -100,14 +99,15 @@
 
 <section id="features" class="soft">
   <div class="wrap">
-    <h2>Made for everyone with more than one mailbox.</h2>
+    <h2>For the self-employed and anyone with several email addresses.</h2>
+    <p class="intro">Enquiries go to your business address, invoices to a second one, private mail to a third. Sendwell keeps it all together, and you still reply with the matching address and signature.</p>
     <div class="scenes">
       <div class="scene butter">
         <div class="slip" aria-hidden="true">
-          <p><span>From</span><b><i style="background:#4A7CF0"></i>support@example.com</b></p>
+          <p><span>From</span><b><i style="background:#4A7CF0"></i>billing@example.com</b></p>
           <p><span>To</span>jonas@example.com</p>
-          <p><span>Subject</span>Re: Login no longer works</p>
-          <p class="text">Hi Jonas, thanks for your message. We’ll look into it today.</p>
+          <p><span>Subject</span>Re: Question about the invoice</p>
+          <p class="text">Hello, please find the corrected invoice attached.</p>
         </div>
         <h3>Reply from the right account</h3>
         <p>Sendwell automatically replies from the mailbox the email was sent to, even from Sent, Archive or Spam.</p>
@@ -115,7 +115,7 @@
       <div class="scene coral">
         <div class="slip" aria-hidden="true">
           <p class="warn">This email has already been answered. The reply is in “Sent”.</p>
-          <p><b>Lena M.</b></p><p>Quote for the spring project</p>
+          <p><b>Lena M.</b></p><p>Request for a quote</p>
         </div>
         <h3>A warning before a second reply</h3>
         <p>If you share a mailbox with others, Sendwell checks the Sent folder and warns you before a second reply goes out.</p>
@@ -140,7 +140,7 @@
       <div>
         <table class="rights">
           <caption>Example of AI permissions</caption>
-          <thead><tr><td></td><th scope="col">Sales</th><th scope="col">Support</th><th scope="col">Private</th><th scope="col">Gmail</th></tr></thead>
+          <thead><tr><td></td><th scope="col">Customers</th><th scope="col">Invoices</th><th scope="col">Private</th><th scope="col">Gmail<a class="star" href="#gmail" aria-label="Note on Gmail">*</a></th></tr></thead>
           <tbody>
             <tr><th scope="row">Read<small>Sender, subject and date</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">allowed</span></td><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">allowed</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">not allowed</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">blocked</span></td></tr>
             <tr><th scope="row">Read text preview<small>Loaded message text</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">allowed</span></td><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">allowed</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">not allowed</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">blocked</span></td></tr>
@@ -149,12 +149,12 @@
             <tr><th scope="row">Ask to send<small>You confirm every email yourself</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">allowed</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">not allowed</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">not allowed</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">blocked</span></td></tr>
           </tbody>
         </table>
-        <p class="note">Gmail mailboxes are not available to any AI.</p>
+        <p class="note" id="gmail">* You can use Gmail in Sendwell as usual, it is only blocked for AI apps. This is due to a Google requirement: AI assistants have to access Gmail through <a href="https://workspace.google.com/terms/ai-tools/">Google’s own interface</a>. If your AI app offers a Gmail connection, you set it up there with your Google Account. It then works independently of Sendwell.</p>
       </div>
       <div class="ask">
-        <p class="me">What came in for Sales today? Tell Lena that we can start in April.</p>
-        <p class="ai">One new email: Lena M. asks whether the setup is included in the price and whether you can start in April. I have drafted a reply.</p>
-        <div class="confirm" aria-hidden="true"><b>Send email with Sendwell now?</b><p>To: Lena M.<br>Subject: Re: Quote for the spring project</p><p class="pick"><span>Cancel</span><span>Send</span></p></div>
+        <p class="me">Which customer enquiries came in today? Tell Lena that I can start in April.</p>
+        <p class="ai">One new enquiry: Lena M. would like a quote and asks whether you can start in April and whether the setup is included in the price. I have drafted a reply.</p>
+        <div class="confirm" aria-hidden="true"><b>Send email with Sendwell now?</b><p>To: Lena M.<br>Subject: Re: Request for a quote</p><p class="pick"><span>Cancel</span><span>Send</span></p></div>
         <h3>Nothing is sent without you</h3>
         <p>You confirm every email yourself, in Sendwell or in a confirmation form in your AI app. The connection only runs locally on your Mac (127.0.0.1) and is secured with its own key.</p>
       </div>
@@ -163,7 +163,7 @@
     <ol class="steps">
       <li><b>Click “Connect to Claude”</b>Sendwell copies a connection code and opens the extension in Claude Desktop.</li>
       <li><b>Install and paste the code</b>No JSON, no terminal. Claude Desktop stores the code confidentially.</li>
-      <li><b>Choose permissions per mailbox</b>For example: your AI may read and draft in Support, while Private stays off limits.</li>
+      <li><b>Choose permissions per mailbox</b>For example: your AI may read and draft in Invoices, while Private stays off limits.</li>
     </ol>
     <div class="small-print">
       <p>You connect ChatGPT for Mac and other apps with MCP using the connection details from Sendwell. <a href="support.html#ai">See how</a>. ChatGPT in the browser or on your phone can’t connect.</p>
@@ -221,7 +221,7 @@
   <div>
     <details><summary>Which email providers does Sendwell support?</summary><p>Gmail as well as mailboxes at Strato, IONOS, GMX, WEB.DE, T-Online, freenet, mailbox.org, Posteo, Hetzner, Hostinger and Titan.</p></details>
     <details><summary>Does Sendwell read my emails on a server?</summary><p>No. Emails go straight from the provider to your device. Our servers only hold your Sendwell account, your list of mailboxes, so that it is the same on iPhone and Mac, and the events in the team calendar if you use it.</p></details>
-    <details><summary>Do I need an AI to use Sendwell?</summary><p>No. Sendwell is a complete mail app. The AI connection on the Mac is optional and you can turn it on and off at any time. No AI has access to Gmail mailboxes.</p></details>
+    <details><summary>Do I need an AI to use Sendwell?</summary><p>No. Sendwell is a complete mail app. The AI connection on the Mac is optional and you can turn it on and off at any time. No AI has access to Gmail mailboxes through Sendwell, <a href="#gmail">because of a Google requirement</a>.</p></details>
     <details><summary>Can the AI send emails without me?</summary><p>No. It can only ask to send. An email is only sent once you confirm it yourself.</p></details>
     <details><summary>What is MCP?</summary><p>The Model Context Protocol is an open standard that lets AI assistants such as Claude or ChatGPT work with apps. Sendwell uses it to give your AI exactly the tools you allow.</p></details>
     <details><summary>When will Sendwell be in the App Store?</summary><p>We are currently testing with our first users. Write to <a href="mailto:info@fivo-consulting.com">info@fivo-consulting.com</a> if you want to join.</p></details>

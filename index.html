@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/">
 <link rel="icon" href="img/icon-512.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="landing.css">
 </head>
@@ -32,29 +32,28 @@
   <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" fill="#fff" fill-opacity=".5"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/></symbol>
 </svg>
 
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-512.png" alt="" width="34" height="34">Sendwell</a>
+    <nav aria-label="Hauptmenü"><a href="#funktionen">Funktionen</a><a href="#claude">KI-Anbindung</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a></nav>
+    <a class="switch" href="en/" lang="en" hreflang="en"><span class="long">English</span><span class="short" aria-hidden="true">EN</span></a>
+    <a class="btn small" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a>
+    <details class="menu"><summary>Menü</summary><div><a href="#funktionen">Funktionen</a><a href="#claude">KI-Anbindung</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a></div></details>
+  </div>
+</header>
 <div class="hero">
-  <header class="top wrap">
-    <a class="brand" href="./"><img src="img/icon-512.png" alt="" width="38" height="38">Sendwell</a>
-    <nav aria-label="Seite">
-      <a href="#funktionen">Funktionen</a><a href="#claude">KI</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a><a href="en/" lang="en" hreflang="en">English</a>
-    </nav>
-    <details class="menu">
-      <summary>Menü</summary>
-      <div><a href="#funktionen">Funktionen</a><a href="#claude">KI</a><a href="#sicherheit">Sicherheit</a><a href="#tarife">Tarife</a><a href="#fragen">Fragen</a><a href="en/" lang="en" hreflang="en">English</a></div>
-    </details>
-  </header>
   <div class="wrap stage">
     <div class="pitch">
       <h1>Alle Postfächer. <br>Eine ruhige Inbox.</h1>
-      <p>Sendwell ist eine Mail-App für iPhone und Mac. Sie holt die Mails aus allen deinen Konten in einen Posteingang. Wenn du willst, hilft dir deine KI-App beim Sortieren und Antworten, aber nur dort, wo du es erlaubst.</p>
+      <p>Sendwell ist die Mail-App für Selbstständige, kleine Teams und alle mit mehreren Mailadressen. Kundenanfragen, Rechnungen und Privates kommen in einem Posteingang an, auf iPhone und Mac. Wenn du willst, hilft deine KI-App mit, aber nur dort, wo du es erlaubst.</p>
       <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a><a class="more" href="#app">App ansehen</a></p>
       <p class="soon">Bald im App Store. Mit bis zu zwei Postfächern kostenlos.</p>
     </div>
     <div class="pile" aria-hidden="true">
       <div class="letter l1"><svg style="color:#24A86B"><use href="#stamp"/></svg><b>Papa</b><span>Fotos vom Wochenende</span></div>
-      <div class="letter l2"><svg style="color:#2F66E0"><use href="#stamp"/></svg><b>Jonas K.</b><span>Login klappt nicht mehr</span></div>
+      <div class="letter l2"><svg style="color:#2F66E0"><use href="#stamp"/></svg><b>Jonas K.</b><span>Frage zur Rechnung</span></div>
       <div class="letter l3"><svg style="color:#8A4BE0"><use href="#stamp"/></svg><b>Steuerbüro</b><span>Unterlagen für das Quartal</span></div>
-      <div class="letter l4"><svg style="color:#D42F4C"><use href="#stamp"/></svg><b>Lena M.</b><span>Angebot für das Frühjahrsprojekt</span><i></i><i></i><i></i></div>
+      <div class="letter l4"><svg style="color:#D42F4C"><use href="#stamp"/></svg><b>Lena M.</b><span>Anfrage für ein Angebot</span><i></i><i></i><i></i></div>
       <svg class="lip" viewBox="0 0 620 96" preserveAspectRatio="none"><path d="M-2000 0H96q24 0 36 20l26 44q14 22 40 22H422q26 0 40-22l26-44q12-20 36-20H2620v96H-2000z"/></svg>
     </div>
   </div>
@@ -70,27 +69,27 @@
       <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="boxes" role="group" aria-label="Postfach wählen">
         <button type="button" data-box="" aria-pressed="true"><i style="background:var(--text)"></i>Alle Postfächer<span>2</span></button>
-        <button type="button" data-box="v" aria-pressed="false"><i style="background:#E8365A"></i>Vertrieb<span>1</span></button>
-        <button type="button" data-box="s" aria-pressed="false"><i style="background:#4A7CF0"></i>Support<span>1</span></button>
+        <button type="button" data-box="v" aria-pressed="false"><i style="background:#E8365A"></i>Kunden<span>1</span></button>
+        <button type="button" data-box="s" aria-pressed="false"><i style="background:#4A7CF0"></i>Rechnungen<span>1</span></button>
         <button type="button" data-box="p" aria-pressed="false"><i style="background:#24A86B"></i>Privat</button>
       </div>
     </div>
     <div class="list">
       <h3>Posteingang</h3>
       <p class="sub" id="demo-box">Alle Postfächer</p>
-      <button type="button" class="mail new" data-box="v" data-mail="1" aria-pressed="true"><span class="av" style="--h:350">LM</span><b>Lena M.</b><time><i style="background:#E8365A"></i>09:12</time><strong>Angebot für das Frühjahrsprojekt</strong><small>Danke für euer Angebot. Zwei Rückfragen: Ist die …</small></button>
-      <button type="button" class="mail new" data-box="s" data-mail="2" aria-pressed="false"><span class="av" style="--h:220">JK</span><b>Jonas K.</b><time><i style="background:#4A7CF0"></i>08:47</time><strong>Login klappt nicht mehr</strong><small>Seit dem Update kann ich mich nicht mehr …</small></button>
+      <button type="button" class="mail new" data-box="v" data-mail="1" aria-pressed="true"><span class="av" style="--h:350">LM</span><b>Lena M.</b><time><i style="background:#E8365A"></i>09:12</time><strong>Anfrage für ein Angebot</strong><small>Wir planen für das Frühjahr ein neues Projekt …</small></button>
+      <button type="button" class="mail new" data-box="s" data-mail="2" aria-pressed="false"><span class="av" style="--h:220">JK</span><b>Jonas K.</b><time><i style="background:#4A7CF0"></i>08:47</time><strong>Frage zur Rechnung</strong><small>Auf der letzten Rechnung fehlt noch unsere …</small></button>
       <button type="button" class="mail" data-box="p" data-mail="3" aria-pressed="false"><span class="av" style="--h:150">PA</span><b>Papa</b><time><i style="background:#24A86B"></i>Gestern</time><strong>Fotos vom Wochenende</strong><small>Hier sind die Bilder vom Ausflug, die schönsten …</small></button>
-      <button type="button" class="mail" data-box="v" data-mail="4" aria-pressed="false"><span class="av" style="--h:30">ST</span><b>Steuerbüro</b><time><i style="background:#E8365A"></i>Mo</time><strong>Unterlagen für das Quartal</strong><small>Bitte schickt uns bis Freitag die Belege …</small></button>
+      <button type="button" class="mail" data-box="v" data-mail="4" aria-pressed="false"><span class="av" style="--h:30">ST</span><b>Steuerbüro</b><time><i style="background:#E8365A"></i>Mo</time><strong>Unterlagen für das Quartal</strong><small>Bitte schicken Sie uns bis Freitag die …</small></button>
       <p class="bundle"><b>Newsletter</b> 6</p>
       <p class="bundle"><b>Benachrichtigungen</b> 3</p>
     </div>
     <div class="read" aria-live="polite">
       <button type="button" class="back">Zurück zum Posteingang</button>
-      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>An Vertrieb</p><h3>Angebot für das Frühjahrsprojekt</h3><p class="meta">Lena M., heute um 09:12</p><p>Hallo zusammen,</p><p>danke für euer Angebot. Zwei Rückfragen: Ist die Einrichtung im Preis enthalten, und könnt ihr im April starten?</p><p>Viele Grüße<br>Lena</p></article>
-      <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>An Support</p><h3>Login klappt nicht mehr</h3><p class="meta">Jonas K., heute um 08:47</p><p>Guten Morgen,</p><p>seit dem Update kann ich mich nicht mehr anmelden. Die App springt nach dem Passwort zurück zur Startseite. Was kann ich tun?</p><p>Danke und Gruß<br>Jonas</p></article>
+      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>An Kunden</p><h3>Anfrage für ein Angebot</h3><p class="meta">Lena M., heute um 09:12</p><p>Guten Tag,</p><p>wir planen für das Frühjahr ein neues Projekt und hätten gern ein Angebot. Könnten Sie im April starten, und ist die Einrichtung im Preis enthalten?</p><p>Viele Grüße<br>Lena</p></article>
+      <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>An Rechnungen</p><h3>Frage zur Rechnung</h3><p class="meta">Jonas K., heute um 08:47</p><p>Guten Morgen,</p><p>auf der letzten Rechnung fehlt noch unsere Bestellnummer. Könnten Sie sie ergänzen und die Rechnung neu schicken?</p><p>Danke und Gruß<br>Jonas</p></article>
       <article data-mail="3" hidden><p class="to"><i style="background:#24A86B"></i>An Privat</p><h3>Fotos vom Wochenende</h3><p class="meta">Papa, gestern um 18:20</p><p>Hier sind die Bilder vom Ausflug, die schönsten zuerst. Such dir eins für den Flur aus, ich lasse es drucken.</p><p>Bis Sonntag<br>Papa</p></article>
-      <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>An Vertrieb</p><h3>Unterlagen für das Quartal</h3><p class="meta">Steuerbüro, Montag um 11:05</p><p>Guten Tag,</p><p>bitte schickt uns bis Freitag die Belege für das laufende Quartal. Eine Sammelmail reicht.</p><p>Freundliche Grüße</p></article>
+      <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>An Kunden</p><h3>Unterlagen für das Quartal</h3><p class="meta">Steuerbüro, Montag um 11:05</p><p>Guten Tag,</p><p>bitte schicken Sie uns bis Freitag die Belege für das laufende Quartal. Eine Sammelmail reicht.</p><p>Freundliche Grüße</p></article>
     </div>
   </div>
   <p class="caption">Vereinfachte Darstellung mit erfundenen Mails.</p>
@@ -100,14 +99,15 @@
 
 <section id="funktionen" class="soft">
   <div class="wrap">
-    <h2>Gemacht für alle, die mehr als ein Postfach haben.</h2>
+    <h2>Für Selbstständige und alle, die mehrere Mailadressen haben.</h2>
+    <p class="intro">Anfragen kommen an die Firmenadresse, Rechnungen an eine zweite, Privates an eine dritte. In Sendwell liegt alles beieinander, und du antwortest trotzdem mit der passenden Adresse und Signatur.</p>
     <div class="scenes">
       <div class="scene butter">
         <div class="slip" aria-hidden="true">
-          <p><span>Von</span><b><i style="background:#4A7CF0"></i>support@beispiel.de</b></p>
+          <p><span>Von</span><b><i style="background:#4A7CF0"></i>rechnung@beispiel.de</b></p>
           <p><span>An</span>jonas@beispiel.de</p>
-          <p><span>Betreff</span>Re: Login klappt nicht mehr</p>
-          <p class="text">Hallo Jonas, danke für deine Nachricht. Wir schauen uns das heute an.</p>
+          <p><span>Betreff</span>Re: Frage zur Rechnung</p>
+          <p class="text">Guten Tag, die ergänzte Rechnung finden Sie im Anhang.</p>
         </div>
         <h3>Antworten aus dem richtigen Konto</h3>
         <p>Sendwell antwortet automatisch aus dem Postfach, an das die Mail ging, auch aus Gesendet, Archiv oder Spam.</p>
@@ -115,7 +115,7 @@
       <div class="scene coral">
         <div class="slip" aria-hidden="true">
           <p class="warn">Auf diese Mail wurde schon geantwortet. Die Antwort liegt in „Gesendet“.</p>
-          <p><b>Lena M.</b></p><p>Angebot für das Frühjahrsprojekt</p>
+          <p><b>Lena M.</b></p><p>Anfrage für ein Angebot</p>
         </div>
         <h3>Warnung vor doppelten Antworten</h3>
         <p>Teilst du dir ein Postfach mit anderen, prüft Sendwell den Ordner „Gesendet“ und warnt dich, bevor eine zweite Antwort rausgeht.</p>
@@ -140,7 +140,7 @@
       <div>
         <table class="rights">
           <caption>Beispiel für KI-Rechte</caption>
-          <thead><tr><td></td><th scope="col">Vertrieb</th><th scope="col">Support</th><th scope="col">Privat</th><th scope="col">Gmail</th></tr></thead>
+          <thead><tr><td></td><th scope="col">Kunden</th><th scope="col">Rechnungen</th><th scope="col">Privat</th><th scope="col">Gmail<a class="star" href="#gmail" aria-label="Hinweis zu Gmail">*</a></th></tr></thead>
           <tbody>
             <tr><th scope="row">Lesen<small>Absender, Betreff und Datum</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">erlaubt</span></td><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">erlaubt</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">nicht erlaubt</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">gesperrt</span></td></tr>
             <tr><th scope="row">Textvorschau lesen<small>Geladener Nachrichtentext</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">erlaubt</span></td><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">erlaubt</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">nicht erlaubt</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">gesperrt</span></td></tr>
@@ -149,12 +149,12 @@
             <tr><th scope="row">Versand anfragen<small>Du bestätigst jede Mail selbst</small></th><td><svg aria-hidden="true"><use href="#yes"/></svg><span class="sr">erlaubt</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">nicht erlaubt</span></td><td><svg aria-hidden="true"><use href="#no"/></svg><span class="sr">nicht erlaubt</span></td><td><svg aria-hidden="true"><use href="#lock"/></svg><span class="sr">gesperrt</span></td></tr>
           </tbody>
         </table>
-        <p class="note">Gmail-Postfächer sind für keine KI verfügbar.</p>
+        <p class="note" id="gmail">* Gmail kannst du in Sendwell ganz normal nutzen, nur für KI-Apps ist es gesperrt. Das liegt an einer Vorgabe von Google: KI-Assistenten müssen über <a href="https://workspace.google.com/terms/ai-tools/">Googles eigene Schnittstelle</a> auf Gmail zugreifen. Bietet deine KI-App eine Gmail-Verbindung an, richtest du sie dort mit deinem Google-Konto ein. Das läuft dann unabhängig von Sendwell.</p>
       </div>
       <div class="ask">
-        <p class="me">Was ist heute im Vertrieb reingekommen? Antworte Lena, dass wir im April starten können.</p>
-        <p class="ai">Eine neue Mail: Lena M. fragt, ob die Einrichtung im Preis enthalten ist und ob ihr im April starten könnt. Ich habe eine Antwort entworfen.</p>
-        <div class="confirm" aria-hidden="true"><b>Mail über Sendwell jetzt senden?</b><p>An: Lena M.<br>Betreff: Re: Angebot für das Frühjahrsprojekt</p><p class="pick"><span>Abbrechen</span><span>Senden</span></p></div>
+        <p class="me">Welche Kundenanfragen kamen heute? Antworte Lena, dass ich im April starten kann.</p>
+        <p class="ai">Eine neue Anfrage: Lena M. möchte ein Angebot und fragt, ob du im April starten kannst und die Einrichtung im Preis enthalten ist. Ich habe eine Antwort entworfen.</p>
+        <div class="confirm" aria-hidden="true"><b>Mail über Sendwell jetzt senden?</b><p>An: Lena M.<br>Betreff: Re: Anfrage für ein Angebot</p><p class="pick"><span>Abbrechen</span><span>Senden</span></p></div>
         <h3>Senden geht nie ohne dich</h3>
         <p>Jede Mail bestätigst du selbst, in Sendwell oder in einem Bestätigungsformular in deiner KI-App. Die Verbindung läuft nur lokal auf deinem Mac (127.0.0.1) und ist mit einem eigenen Schlüssel gesichert.</p>
       </div>
@@ -163,7 +163,7 @@
     <ol class="steps">
       <li><b>„Mit Claude verbinden“ klicken</b>Sendwell kopiert einen Verbindungscode und öffnet die Erweiterung in Claude Desktop.</li>
       <li><b>Installieren und Code einfügen</b>Kein JSON, kein Terminal. Claude Desktop speichert den Code vertraulich.</li>
-      <li><b>Rechte pro Postfach wählen</b>Zum Beispiel: Support darf die KI lesen und entwerfen, Privat bleibt tabu.</li>
+      <li><b>Rechte pro Postfach wählen</b>Zum Beispiel: Bei Rechnungen darf die KI lesen und entwerfen, Privat bleibt tabu.</li>
     </ol>
     <div class="small-print">
       <p>ChatGPT für den Mac und andere Apps mit MCP verbindest du mit den Verbindungsdaten aus Sendwell. <a href="support.html#ki">So geht’s</a>. ChatGPT im Browser oder auf dem Handy kann sich nicht verbinden.</p>
@@ -221,7 +221,7 @@
   <div>
     <details><summary>Welche Mail-Anbieter unterstützt Sendwell?</summary><p>Gmail sowie Postfächer bei Strato, IONOS, GMX, WEB.DE, T-Online, freenet, mailbox.org, Posteo, Hetzner, Hostinger und Titan.</p></details>
     <details><summary>Liest Sendwell meine Mails auf einem Server mit?</summary><p>Nein. Mails kommen direkt vom Anbieter auf dein Gerät. Auf unseren Servern liegen nur dein Sendwell-Konto, die Liste deiner Postfächer, damit sie auf iPhone und Mac gleich ist, und die Termine im Teamkalender, wenn du ihn nutzt.</p></details>
-    <details><summary>Brauche ich eine KI, um Sendwell zu nutzen?</summary><p>Nein. Sendwell ist eine vollständige Mail-App. Die KI-Anbindung auf dem Mac ist optional, du kannst sie jederzeit ein- und ausschalten. Auf Gmail-Postfächer hat keine KI Zugriff.</p></details>
+    <details><summary>Brauche ich eine KI, um Sendwell zu nutzen?</summary><p>Nein. Sendwell ist eine vollständige Mail-App. Die KI-Anbindung auf dem Mac ist optional, du kannst sie jederzeit ein- und ausschalten. Auf Gmail-Postfächer hat über Sendwell keine KI Zugriff, <a href="#gmail">das liegt an einer Vorgabe von Google</a>.</p></details>
     <details><summary>Kann die KI ohne mich Mails verschicken?</summary><p>Nein. Sie kann einen Versand nur anfragen. Gesendet wird erst, wenn du die Mail selbst bestätigst.</p></details>
     <details><summary>Was ist MCP?</summary><p>Das Model Context Protocol ist ein offener Standard, über den KI-Assistenten wie Claude oder ChatGPT mit Apps zusammenarbeiten. Sendwell stellt deiner KI darüber genau die Werkzeuge bereit, die du freigibst.</p></details>
     <details><summary>Wann kommt Sendwell in den App Store?</summary><p>Wir testen gerade mit ersten Nutzern. Schreib uns an <a href="mailto:info@fivo-consulting.com">info@fivo-consulting.com</a>, wenn du dabei sein willst.</p></details>
