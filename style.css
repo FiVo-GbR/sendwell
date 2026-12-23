@@ -58,9 +58,12 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .bar .wrap { display: flex; align-items: center; gap: 24px; min-height: 72px; }
 .bar nav { display: flex; gap: clamp(18px, 2.2vw, 32px); margin-inline: auto; }
 .bar nav a { padding-block: 12px; color: inherit; text-decoration: none; font-weight: 500; font-size: 16px; white-space: nowrap; }
-.bar nav a:hover, .switch:hover { color: var(--accent); }
-.switch { padding: 12px 4px; color: inherit; text-decoration: none; font-size: 16px; font-weight: 500; }
-.switch .short { display: none; }
+.bar nav a:hover { color: var(--accent); }
+.switch { display: inline-flex; flex: none; gap: 2px; padding: 2px; border: 1px solid var(--separator); border-radius: 8px; }
+.switch > * { display: grid; place-items: center; min-width: 34px; min-height: 30px; border-radius: 5px; font-size: 13px; font-weight: 600; }
+.switch span { background: var(--text); color: var(--background); }
+.switch a { color: var(--secondary); text-decoration: none; }
+.switch a:hover { background: var(--panel); color: var(--text); }
 .menu { display: none; position: relative; }
 .menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--separator); border-radius: 8px; font-weight: 600; font-size: 16px; }
 .menu summary::-webkit-details-marker { display: none; }
@@ -70,7 +73,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .btn:hover { background: #FF8882; }
 .btn.small { color: #2A0F17; min-height: 44px; padding: 0 18px; font-size: 16px; border-radius: 8px; }
 @media (max-width: 1020px) { .bar nav { display: none; } .bar .switch { margin-left: auto; } .menu { display: block; } }
-@media (max-width: 560px) { .bar .wrap { gap: 12px; min-height: 64px; } .bar .btn { display: none; } .switch .long { display: none; } .switch .short { display: inline; } .switch { padding-inline: 12px; } }
+@media (max-width: 560px) { .bar .wrap { gap: 12px; min-height: 64px; } .bar .btn { display: none; } }
 .brand { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; color: inherit; text-decoration: none; font-weight: 600; font-size: 20px; letter-spacing: -0.01em; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; }
 
