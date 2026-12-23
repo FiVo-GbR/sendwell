@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sendwell-app.com/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/support.html"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/en/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/support.html"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/imprint.html"/>
+  </url>
+  <url>
+    <loc>https://sendwell-app.com/en/imprint.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sendwell-app.com/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/imprint.html"/>
+  </url>
+</urlset>
