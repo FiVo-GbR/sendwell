@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sendwell – Help and contact</title>
-<meta name="description" content="Help with Sendwell: contact, mailboxes, Claude connection, subscription and account deletion.">
+<meta name="description" content="Help with Sendwell: contact, mailboxes, AI connection, subscription and account deletion.">
 <link rel="alternate" hreflang="de" href="https://sendwell-app.com/support.html">
 <link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/support.html">
 <link rel="icon" href="../img/icon-512.png" type="image/png">
@@ -25,14 +25,25 @@
 <p>Open the mailboxes in Sendwell and choose your provider. For Gmail, you sign in with Google. For all other providers, you enter your address and password. After that, the password is kept in your device’s keychain. To avoid entering it again on your other Apple devices, turn on “Sync passwords via iCloud” under Mailboxes in Sendwell.</p>
 <p>If the provider rejects the sign-in, a setting there often helps: at GMX and WEB.DE, first turn on access via IMAP in the email settings in your browser. T-Online requires a separate email password for mail apps, which you set in your Telekom account settings.</p>
 
-<h2>Connect Claude on your Mac</h2>
+<h2 id="ai">Connect an AI app on your Mac</h2>
+<p>Sendwell works with Claude, ChatGPT and other AI apps on the Mac that support local MCP servers.</p>
+<h3>Claude</h3>
 <ol>
   <li>Install Claude Desktop and sign in.</li>
-  <li>In Sendwell, choose “Start the local connection” under Settings › Claude connection.</li>
+  <li>In Sendwell, choose “Start the local connection” under Settings › AI connection.</li>
   <li>Click “Connect to Claude”. Sendwell copies a connection code and opens the extension in Claude Desktop.</li>
   <li>In Claude Desktop, choose “Install”, paste the code and turn on the extension.</li>
 </ol>
-<p>Sendwell must be open while Claude accesses it. In the mailbox details, you decide which mailboxes Claude sees and what Claude may do there. Gmail mailboxes are not available to Claude because Google restricts access to Gmail by AI assistants. Unfortunately, we have no influence on that. On the Free plan, Claude can only read.</p>
+<h3>ChatGPT and other apps</h3>
+<ol>
+  <li>In Sendwell, choose “Start the local connection” under Settings › AI connection.</li>
+  <li>Expand “Connect ChatGPT or another AI app” and click “Copy connection details”.</li>
+  <li>In ChatGPT for Mac, add a server under Settings › MCP servers and choose the type STDIO.</li>
+  <li>Enter the command, argument and both environment variables from the copied details, save and restart ChatGPT.</li>
+</ol>
+<p>Other apps with MCP work the same way. Python 3 must be installed on your Mac. The connection details contain your key, so don’t share them. ChatGPT in the browser or on your phone can’t connect to Sendwell.</p>
+<h3>What the AI may do</h3>
+<p>Sendwell must be open while the AI app accesses it. In the mailbox details, you decide which mailboxes it sees and what it may do there. Gmail mailboxes are not available to any AI because Google restricts access to Gmail by AI assistants. Unfortunately, we have no influence on that. On the Free plan, the AI can only read.</p>
 
 <h2>Cancel Sendwell Pro</h2>
 <p>The subscription runs through your Apple Account. You cancel it in your iPhone settings under your name › Subscriptions or in the App Store on your Mac. Deleting the app or your Sendwell account does not end the subscription.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sendwell – Hilfe und Kontakt</title>
-<meta name="description" content="Hilfe zu Sendwell: Kontakt, Postfächer, Claude-Verbindung, Abo und Kontolöschung.">
+<meta name="description" content="Hilfe zu Sendwell: Kontakt, Postfächer, KI-Verbindung, Abo und Kontolöschung.">
 <link rel="alternate" hreflang="de" href="https://sendwell-app.com/support.html">
 <link rel="alternate" hreflang="en" href="https://sendwell-app.com/en/support.html">
 <link rel="icon" href="img/icon-512.png" type="image/png">
@@ -25,14 +25,25 @@
 <p>Öffne in Sendwell die Postfächer und wähle deinen Anbieter. Für Gmail meldest du dich bei Google an. Bei allen anderen Anbietern gibst du Adresse und Passwort ein. Das Passwort liegt danach im Schlüsselbund deines Geräts. Damit du es auf deinen anderen Apple-Geräten nicht noch einmal eingeben musst, schalte in Sendwell unter Postfächer „Passwörter über iCloud abgleichen“ ein.</p>
 <p>Lehnt der Anbieter die Anmeldung ab, hilft oft eine Einstellung dort: Bei GMX und WEB.DE schaltest du im Browser in den E-Mail-Einstellungen zuerst den Abruf über IMAP ein. T-Online verlangt für Mailprogramme ein eigenes E-Mail-Passwort, das du in den Einstellungen deines Telekom-Kontos festlegst.</p>
 
-<h2>Claude auf dem Mac verbinden</h2>
+<h2 id="ki">KI-App auf dem Mac verbinden</h2>
+<p>Sendwell funktioniert mit Claude, ChatGPT und anderen KI-Apps auf dem Mac, die lokale MCP-Server unterstützen.</p>
+<h3>Claude</h3>
 <ol>
   <li>Claude Desktop installieren und anmelden.</li>
-  <li>In Sendwell unter Einstellungen › Claude-Verbindung „Lokale Verbindung starten“ wählen.</li>
+  <li>In Sendwell unter Einstellungen › KI-Verbindung „Lokale Verbindung starten“ wählen.</li>
   <li>„Mit Claude verbinden“ klicken. Sendwell kopiert einen Verbindungscode und öffnet die Erweiterung in Claude Desktop.</li>
   <li>In Claude Desktop „Installieren“ wählen, den Code einfügen und die Erweiterung einschalten.</li>
 </ol>
-<p>Sendwell muss geöffnet sein, solange Claude darauf zugreift. Welche Postfächer Claude sieht und was Claude dort tun darf, legst du in den Postfachdetails fest. Gmail-Postfächer sind für Claude nicht verfügbar, weil Google den Zugriff von KI-Assistenten auf Gmail einschränkt. Darauf haben wir leider keinen Einfluss. Im kostenlosen Tarif kann Claude nur lesen.</p>
+<h3>ChatGPT und andere Apps</h3>
+<ol>
+  <li>In Sendwell unter Einstellungen › KI-Verbindung „Lokale Verbindung starten“ wählen.</li>
+  <li>„ChatGPT oder andere KI-App verbinden“ aufklappen und „Verbindungsdaten kopieren“ klicken.</li>
+  <li>In ChatGPT für den Mac unter Einstellungen › MCP-Server einen Server hinzufügen und den Typ STDIO wählen.</li>
+  <li>Befehl, Argument und die beiden Umgebungsvariablen aus den kopierten Daten eintragen, sichern und ChatGPT neu starten.</li>
+</ol>
+<p>Andere Apps mit MCP verbindest du genauso. Auf dem Mac muss dafür Python 3 installiert sein. Die Verbindungsdaten enthalten deinen Schlüssel, gib sie nicht weiter. ChatGPT im Browser oder auf dem Handy kann sich nicht mit Sendwell verbinden.</p>
+<h3>Was die KI darf</h3>
+<p>Sendwell muss geöffnet sein, solange die KI-App darauf zugreift. Welche Postfächer sie sieht und was sie dort tun darf, legst du in den Postfachdetails fest. Gmail-Postfächer sind für keine KI verfügbar, weil Google den Zugriff von KI-Assistenten auf Gmail einschränkt. Darauf haben wir leider keinen Einfluss. Im kostenlosen Tarif kann die KI nur lesen.</p>
 
 <h2>Sendwell Pro kündigen</h2>
 <p>Das Abo läuft über deine Apple-ID. Du kündigst es in den Einstellungen deines iPhones unter Apple-ID › Abonnements oder im App Store auf dem Mac. Das Löschen der App oder deines Sendwell-Kontos beendet das Abo nicht.</p>
