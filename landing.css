@@ -45,7 +45,8 @@
   .l2 { animation-delay: .08s; } .l3 { animation-delay: .16s; } .l4 { animation-delay: .24s; }
   @keyframes drop { from { translate: 0 -70px; } }
 }
-@media (min-width: 861px) and (max-width: 1240px) { .pitch h1 { font-size: 5vw; margin-right: -40px; } .pile { transform: scale(.86); transform-origin: bottom; } }
+@media (min-width: 861px) { .pitch h1 { font-size: min(5vw, 64px); margin-right: -40px; } }
+@media (min-width: 861px) and (max-width: 1240px) { .pile { transform: scale(.86); transform-origin: bottom; } }
 @media (max-width: 1080px) { .top nav { display: none; } .menu { display: block; } }
 @media (max-width: 860px) {
   .stage { grid-template-columns: 1fr; gap: 0; }
