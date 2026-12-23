@@ -45,7 +45,7 @@
   <div class="wrap stage">
     <div class="pitch">
       <h1>All your mailboxes. <br>One calm inbox.</h1>
-      <p>Sendwell brings your mailboxes together on iPhone and Mac. On your Mac, use your own AI subscription to find messages. With Pro, you can also organise mail and draft replies. You approve each message before it’s sent.</p>
+      <p>Sendwell brings your mailboxes together on iPhone and Mac. On your Mac, connect your own AI app to find messages. With Pro, you can also organise mail and draft replies. You approve each message before it’s sent.</p>
       <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Try%20Sendwell">Join the test</a><a class="more" href="#claude">Explore the MCP connection</a></p>
       <p class="soon">Coming soon to the App Store.</p>
     </div>
@@ -87,7 +87,7 @@
     </div>
     <div class="read" aria-live="polite">
       <button type="button" class="back">Back to the inbox</button>
-      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>To Customers</p><h3>Request for a quote</h3><p class="meta">Lena M., today at 09:12</p><p>Hello,</p><p>we are planning a new project for the spring and would like a quote. Could you start in April, and is the setup included in the price?</p><p>Best regards<br>Lena</p></article>
+      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>To Customers</p><h3>Request for a quote</h3><p class="meta">Lena M., today at 09:12</p><p>Hello,</p><p>we are planning a new project for the spring and would like a quote. Could you start in April, and is the setup included in the price?</p><p>Best regards<br>Lena</p><p><a href="#reply-to-lena">Draft a reply with your AI app</a></p></article>
       <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>To Invoices</p><h3>Question about the invoice</h3><p class="meta">Jonas K., today at 08:47</p><p>Good morning,</p><p>the last invoice is still missing our order number. Could you add it and send the invoice again?</p><p>Thanks and regards<br>Jonas</p></article>
       <article data-mail="3" hidden><p class="to"><i style="background:#24A86B"></i>To Private</p><h3>Photos from the weekend</h3><p class="meta">Dad, yesterday at 18:20</p><p>Here are the pictures from our trip, the best ones first. Pick one for the hallway and I’ll have it printed.</p><p>See you on Sunday<br>Dad</p></article>
       <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>To Customers</p><h3>Documents for the quarter</h3><p class="meta">Tax office, Monday at 11:05</p><p>Hello,</p><p>please send us the receipts for the current quarter by Friday. One email with everything is fine.</p><p>Kind regards</p></article>
@@ -151,10 +151,10 @@
         </table>
         <p class="note" id="gmail">* You can use Gmail in Sendwell as usual, it is only blocked for AI apps. Google requires AI assistants to access Gmail through <a href="https://workspace.google.com/terms/ai-tools/">Google’s own interface</a>. If your AI app offers this, you set it up there. It then works independently of Sendwell.</p>
       </div>
-      <div class="ask">
-        <p class="me">Which customer enquiries came in today? Tell Lena that I can start in April.</p>
-        <p class="ai">One new enquiry: Lena M. would like a quote. I have drafted a reply.</p>
-        <div class="confirm" aria-hidden="true"><b>Send email with Sendwell now?</b><p>To: Lena M.<br>Subject: Re: Request for a quote</p><p class="pick"><span>Cancel</span><span>Send</span></p></div>
+      <div class="ask" id="reply-to-lena" tabindex="-1">
+        <p class="me">Find Lena’s enquiry. Draft a reply saying I can start in April and ask what setup she needs.</p>
+        <div class="ai"><b>Reply draft</b><p>Hi Lena,<br><br>I can start in April. Could you tell me a little more about the setup you need? I’ll list the setup costs separately in the quote.</p></div>
+        <div class="confirm"><b>Send email with Sendwell now?</b><p>To: Lena M.<br>Subject: Re: Request for a quote</p><p class="pick"><span>Cancel</span><span>Send</span></p></div>
       </div>
     </div>
     <h3 class="how">How to connect Claude Desktop</h3>
@@ -180,13 +180,13 @@
 </section>
 
 <section id="security" class="wrap">
-  <h2>Your emails don’t pass through our servers.</h2>
+  <h2>Sendwell fetches your mail directly from your provider.</h2>
   <div class="route">
     <div class="node"><b>Your email provider</b><p>This is where your emails are kept, as before.</p></div>
     <div class="line"><span>Emails, direct and encrypted (TLS)</span></div>
     <div class="node own"><b>Your iPhone and your Mac</b><p>Passwords are kept in the keychain. iCloud only syncs them if you want it to.</p></div>
     <div class="line thin"><span>Account data</span></div>
-    <div class="node"><b>Sendwell in Frankfurt</b><p>Only your account, mailbox list and team calendar events.</p></div>
+    <div class="node"><b>Sendwell in Frankfurt</b><p>Account details, your mailbox list and saved team events.</p></div>
   </div>
   <div class="pledge">
     <p><b>No tracking in the app, no ads, no selling of data.</b></p>
@@ -197,6 +197,7 @@
 <section id="plans" class="soft">
   <div class="wrap">
     <h2>Two mailboxes are free.</h2>
+    <p>You can use Sendwell on its own. If you connect an AI app on your Mac, you keep using your existing account and plan with that provider.</p>
     <table class="plans">
       <thead><tr><td></td><th scope="col">Free<span>€0</span></th><th scope="col">Pro<span>€4.99</span><small>per month or €49.99 per year</small></th></tr></thead>
       <tbody>
@@ -204,11 +205,11 @@
         <tr><th scope="row">Emails</th><td>last 90 days</td><td>all, any time range</td></tr>
         <tr><th scope="row">Replies, signatures, snooze</th><td>yes</td><td>yes</td></tr>
         <tr><th scope="row">Calendar and team calendar</th><td class="none">no</td><td>yes</td></tr>
-        <tr><th scope="row">Your own AI via MCP</th><td>Read mail</td><td>Also organise mail, draft replies and send with approval</td></tr>
+        <tr><th scope="row">Your own AI via MCP</th><td>Read mail</td><td>Also snooze messages, draft replies and send with approval</td></tr>
         <tr><th scope="row">Confirm sending in the AI app</th><td class="none">no</td><td>yes, if the app supports this</td></tr>
       </tbody>
     </table>
-    <p class="caption">Subscribe to and cancel Pro with your Apple Account.</p>
+    <p class="caption">Both Pro plans include a 7-day free trial for eligible new subscribers. Subscribe to and cancel Pro with your Apple Account.</p>
   </div>
 </section>
 
@@ -216,7 +217,7 @@
   <h2>Frequently asked questions</h2>
   <div>
     <details><summary>Which email providers does Sendwell support?</summary><p>Gmail as well as mailboxes at Strato, IONOS, GMX, WEB.DE, T-Online, freenet, mailbox.org, Posteo, Hetzner, Hostinger and Titan.</p></details>
-    <details><summary>Does Sendwell read my emails on a server?</summary><p>No. Emails go straight from the provider to your device. Our servers only hold your Sendwell account, your list of mailboxes, so that it is the same on iPhone and Mac, and the events in the team calendar if you use it.</p></details>
+    <details><summary>Does Sendwell read my emails on a server?</summary><p>Sendwell fetches mail directly from your provider on your device. If you save an event detected in a Gmail message to the team calendar, the title and time are stored on our server. The suggested title comes from the subject line.</p></details>
     <details><summary>Do I need an AI to use Sendwell?</summary><p>No. Sendwell is a complete mail app. The AI connection on the Mac is optional and you can turn it on and off at any time. No AI has access to Gmail mailboxes through Sendwell, <a href="#gmail">because of a Google requirement</a>.</p></details>
     <details><summary>Can the AI send emails without me?</summary><p>No. It can only ask to send. An email is only sent once you confirm it yourself.</p></details>
     <details><summary>What is MCP?</summary><p>The Model Context Protocol is an open standard that lets AI assistants such as Claude or ChatGPT work with apps. Sendwell uses it to give your AI exactly the tools you allow.</p></details>

@@ -45,7 +45,7 @@
   <div class="wrap stage">
     <div class="pitch">
       <h1>Alle Postfächer. <br>Eine ruhige Inbox.</h1>
-      <p>Sendwell bündelt deine Postfächer auf iPhone und Mac. Am Mac kannst du mit deinem eigenen KI-Abo Mails finden. Mit Pro kannst du sie auch sortieren und Antworten entwerfen lassen. Den Versand gibst du selbst frei.</p>
+      <p>Sendwell bündelt deine Postfächer auf iPhone und Mac. Am Mac kannst du deine KI-App verbinden und Mails finden. Mit Pro kannst du sie auch sortieren und Antworten entwerfen lassen. Den Versand gibst du selbst frei.</p>
       <p class="btns"><a class="btn" href="mailto:info@fivo-consulting.com?subject=Sendwell%20testen">Zum Test anmelden</a><a class="more" href="#claude">So funktioniert MCP</a></p>
       <p class="soon">Bald im App Store.</p>
     </div>
@@ -87,7 +87,7 @@
     </div>
     <div class="read" aria-live="polite">
       <button type="button" class="back">Zurück zum Posteingang</button>
-      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>An Kunden</p><h3>Anfrage für ein Angebot</h3><p class="meta">Lena M., heute um 09:12</p><p>Guten Tag,</p><p>wir planen für das Frühjahr ein neues Projekt und hätten gern ein Angebot. Könnten Sie im April starten, und ist die Einrichtung im Preis enthalten?</p><p>Viele Grüße<br>Lena</p></article>
+      <article data-mail="1"><p class="to"><i style="background:#E8365A"></i>An Kunden</p><h3>Anfrage für ein Angebot</h3><p class="meta">Lena M., heute um 09:12</p><p>Guten Tag,</p><p>wir planen für das Frühjahr ein neues Projekt und hätten gern ein Angebot. Könnten Sie im April starten, und ist die Einrichtung im Preis enthalten?</p><p>Viele Grüße<br>Lena</p><p><a href="#antwort-an-lena">Antwort mit deiner KI vorbereiten</a></p></article>
       <article data-mail="2" hidden><p class="to"><i style="background:#4A7CF0"></i>An Rechnungen</p><h3>Frage zur Rechnung</h3><p class="meta">Jonas K., heute um 08:47</p><p>Guten Morgen,</p><p>auf der letzten Rechnung fehlt noch unsere Bestellnummer. Könnten Sie sie ergänzen und die Rechnung neu schicken?</p><p>Danke und Gruß<br>Jonas</p></article>
       <article data-mail="3" hidden><p class="to"><i style="background:#24A86B"></i>An Privat</p><h3>Fotos vom Wochenende</h3><p class="meta">Papa, gestern um 18:20</p><p>Hier sind die Bilder vom Ausflug, die schönsten zuerst. Such dir eins für den Flur aus, ich lasse es drucken.</p><p>Bis Sonntag<br>Papa</p></article>
       <article data-mail="4" hidden><p class="to"><i style="background:#E8365A"></i>An Kunden</p><h3>Unterlagen für das Quartal</h3><p class="meta">Steuerbüro, Montag um 11:05</p><p>Guten Tag,</p><p>bitte schicken Sie uns bis Freitag die Belege für das laufende Quartal. Eine Sammelmail reicht.</p><p>Freundliche Grüße</p></article>
@@ -151,10 +151,10 @@
         </table>
         <p class="note" id="gmail">* Gmail nutzt du in Sendwell ganz normal, nur für KI-Apps ist es gesperrt. Google verlangt, dass KI-Assistenten über <a href="https://workspace.google.com/terms/ai-tools/">Googles eigene Schnittstelle</a> auf Gmail zugreifen. Bietet deine KI-App das an, richtest du es dort ein. Das läuft dann unabhängig von Sendwell.</p>
       </div>
-      <div class="ask">
-        <p class="me">Welche Kundenanfragen kamen heute? Antworte Lena, dass ich im April starten kann.</p>
-        <p class="ai">Eine neue Anfrage: Lena M. möchte ein Angebot. Ich habe eine Antwort entworfen.</p>
-        <div class="confirm" aria-hidden="true"><b>Mail über Sendwell jetzt senden?</b><p>An: Lena M.<br>Betreff: Re: Anfrage für ein Angebot</p><p class="pick"><span>Abbrechen</span><span>Senden</span></p></div>
+      <div class="ask" id="antwort-an-lena" tabindex="-1">
+        <p class="me">Such mir Lenas Anfrage heraus. Schreib ihr, dass ich im April starten kann, und frag, welche Einrichtung sie braucht.</p>
+        <div class="ai"><b>Antwortentwurf</b><p>Guten Tag, Lena,<br><br>ich kann im April starten. Was brauchen Sie für die Einrichtung? Dann kann ich die Kosten dafür im Angebot getrennt ausweisen.</p></div>
+        <div class="confirm"><b>Mail über Sendwell jetzt senden?</b><p>An: Lena M.<br>Betreff: Re: Anfrage für ein Angebot</p><p class="pick"><span>Abbrechen</span><span>Senden</span></p></div>
       </div>
     </div>
     <h3 class="how">So verbindest du Claude Desktop</h3>
@@ -180,13 +180,13 @@
 </section>
 
 <section id="sicherheit" class="wrap">
-  <h2>Deine Mails laufen nicht über unsere Server.</h2>
+  <h2>Sendwell ruft deine Mails direkt beim Anbieter ab.</h2>
   <div class="route">
     <div class="node"><b>Dein Mail-Anbieter</b><p>Hier liegen deine Mails, wie bisher.</p></div>
     <div class="line"><span>Mails, direkt und verschlüsselt (TLS)</span></div>
     <div class="node own"><b>Dein iPhone und dein Mac</b><p>Passwörter liegen im Schlüsselbund. iCloud gleicht sie nur ab, wenn du willst.</p></div>
     <div class="line thin"><span>Konto-Daten</span></div>
-    <div class="node"><b>Sendwell in Frankfurt</b><p>Nur Konto, Postfach-Liste und Termine im Teamkalender.</p></div>
+    <div class="node"><b>Sendwell in Frankfurt</b><p>Kontodaten, Postfachliste und gespeicherte Teamtermine.</p></div>
   </div>
   <div class="pledge">
     <p><b>Kein Tracking in der App, keine Werbung, kein Verkauf von Daten.</b></p>
@@ -197,6 +197,7 @@
 <section id="tarife" class="soft">
   <div class="wrap">
     <h2>Zwei Postfächer sind kostenlos.</h2>
+    <p>Du kannst Sendwell ohne KI nutzen. Verbindest du deine KI-App auf dem Mac, nutzt du dafür dein eigenes Konto und deinen Tarif beim KI-Anbieter.</p>
     <table class="plans">
       <thead><tr><td></td><th scope="col">Free<span>0 €</span></th><th scope="col">Pro<span>4,99 €</span><small>im Monat oder 49,99 € im Jahr</small></th></tr></thead>
       <tbody>
@@ -204,11 +205,11 @@
         <tr><th scope="row">Mails</th><td>letzte 90 Tage</td><td>alle, Zeitraum frei wählbar</td></tr>
         <tr><th scope="row">Antworten, Signaturen, Wiedervorlagen</th><td>ja</td><td>ja</td></tr>
         <tr><th scope="row">Kalender und Teamkalender</th><td class="none">nein</td><td>ja</td></tr>
-        <tr><th scope="row">Eigene KI über MCP</th><td>Mails lesen</td><td>auch sortieren, entwerfen und nach Freigabe senden</td></tr>
+        <tr><th scope="row">Eigene KI über MCP</th><td>Mails lesen</td><td>auch Mails auf Wiedervorlage legen, Antworten entwerfen und nach Freigabe senden</td></tr>
         <tr><th scope="row">Versand in der KI-App bestätigen</th><td class="none">nein</td><td>ja, wenn die App das unterstützt</td></tr>
       </tbody>
     </table>
-    <p class="caption">Abschluss und Kündigung von Pro über deine Apple-ID.</p>
+    <p class="caption">Beide Pro-Abos bieten berechtigten Neukunden 7 Tage gratis. Abschluss und Kündigung von Pro über deine Apple-ID.</p>
   </div>
 </section>
 
@@ -216,7 +217,7 @@
   <h2>Häufige Fragen</h2>
   <div>
     <details><summary>Welche Mail-Anbieter unterstützt Sendwell?</summary><p>Gmail sowie Postfächer bei Strato, IONOS, GMX, WEB.DE, T-Online, freenet, mailbox.org, Posteo, Hetzner, Hostinger und Titan.</p></details>
-    <details><summary>Liest Sendwell meine Mails auf einem Server mit?</summary><p>Nein. Mails kommen direkt vom Anbieter auf dein Gerät. Auf unseren Servern liegen nur dein Sendwell-Konto, die Liste deiner Postfächer, damit sie auf iPhone und Mac gleich ist, und die Termine im Teamkalender, wenn du ihn nutzt.</p></details>
+    <details><summary>Liest Sendwell meine Mails auf einem Server mit?</summary><p>Sendwell ruft Mails auf deinem Gerät direkt beim Anbieter ab. Speicherst du einen in einer Gmail-Mail erkannten Termin im Teamkalender, werden Titel und Uhrzeit auf unserem Server gespeichert. Der vorgeschlagene Titel stammt aus dem Betreff.</p></details>
     <details><summary>Brauche ich eine KI, um Sendwell zu nutzen?</summary><p>Nein. Sendwell ist eine vollständige Mail-App. Die KI-Anbindung auf dem Mac ist optional, du kannst sie jederzeit ein- und ausschalten. Auf Gmail-Postfächer hat über Sendwell keine KI Zugriff, <a href="#gmail">das liegt an einer Vorgabe von Google</a>.</p></details>
     <details><summary>Kann die KI ohne mich Mails verschicken?</summary><p>Nein. Sie kann einen Versand nur anfragen. Gesendet wird erst, wenn du die Mail selbst bestätigst.</p></details>
     <details><summary>Was ist MCP?</summary><p>Das Model Context Protocol ist ein offener Standard, über den KI-Assistenten wie Claude oder ChatGPT mit Apps zusammenarbeiten. Sendwell stellt deiner KI darüber genau die Werkzeuge bereit, die du freigibst.</p></details>
