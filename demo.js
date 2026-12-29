@@ -83,3 +83,14 @@
   configure();
   motion.addEventListener("change", configure);
 }
+
+// Links auf eine Frage klappen sie auch auf.
+(() => {
+  const open = () => {
+    const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (target && target.matches("details")) { target.open = true; target.scrollIntoView(); }
+  };
+  addEventListener("hashchange", open);
+  document.querySelectorAll('.caption a[href^="#"]').forEach((link) => link.addEventListener("click", () => setTimeout(open)));
+  open();
+})();
