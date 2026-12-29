@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=mcp2">
-<link rel="stylesheet" href="landing.css?v=pro2">
+<link rel="stylesheet" href="landing.css?v=pro3">
 </head>
 <body class="landing">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -204,15 +204,16 @@
         <tr><th scope="row">E-Mails</th><td>letzte 90 Tage</td><td>alle, Zeitraum frei wählbar</td></tr>
         <tr><th scope="row">Signaturen, Wiedervorlagen, später senden</th><td><span class="yes" role="img" aria-label="enthalten">✓</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
         <tr><th scope="row">Kalender</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
-        <tr><th scope="row">Gemeinsamer Teamkalender</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span> 4,99 € pro Person und Monat</td></tr>
+        <tr><th scope="row">Gemeinsamer Teamkalender</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span><small>4,99 € pro Person und Monat</small></td></tr>
         <tr><th scope="row">Mailvorlagen</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
         <tr><th scope="row">Erinnerungen bei fehlender Antwort</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
         <tr><th scope="row">KI-Anbindung am Mac</th><td>lesen</td><td>lesen, sortieren, entwerfen, senden nach Freigabe</td></tr>
-        <tr><th scope="row">Versand in der KI-App bestätigen</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span> je nach KI-App</td></tr>
+        <tr><th scope="row">Versand in der KI-App bestätigen<a class="fn" href="#fn-versand" aria-label="Fußnote 1">1</a></th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
       </tbody>
     </table>
     <p class="caption">Pro wird pro Person abgerechnet, auch im Team. Abschluss und Kündigung über deine Apple-ID.</p>
     <p class="caption">Für die KI-Anbindung verbindest du deinen eigenen Claude- oder ChatGPT-Account über MCP.</p>
+    <p class="caption" id="fn-versand"><sup>1</sup> Mails deiner KI gehen nur mit deiner Bestätigung raus. Du bestätigst sie in Sendwell oder direkt im Chat, wenn deine KI-App ein Bestätigungsfenster anzeigen kann. <a href="#versand-bestaetigen">Mehr dazu</a></p>
   </div>
 </section>
 
@@ -224,6 +225,7 @@
     <details><summary>Brauche ich eine KI, um Sendwell zu nutzen?</summary><p>Nein. Sendwell ist eine vollständige Mail-App. Die KI-Anbindung auf dem Mac ist optional, du kannst sie jederzeit ein- und ausschalten. Auf Gmail-Postfächer hat über Sendwell keine KI Zugriff, <a href="#gmail">das liegt an einer Vorgabe von Google</a>.</p></details>
     <details><summary>Muss mein Mac an sein?</summary><p>Nur für die KI-Anbindung. Sie läuft über Sendwell auf deinem Mac, deshalb muss er an und Sendwell geöffnet sein. Deine Mails liest und schreibst du auf dem iPhone auch ohne Mac.</p></details>
     <details><summary>Kann die KI ohne mich Mails verschicken?</summary><p>Nein. Sie kann einen Versand nur anfragen. Gesendet wird erst, wenn du die Mail selbst bestätigst.</p></details>
+    <details id="versand-bestaetigen"><summary>Wo bestätige ich Mails, die meine KI senden möchte?</summary><p>In Sendwell: Du prüfst Absender, Empfänger und Text und bestätigst den Versand. Das geht mit jeder verbundenen KI-App.</p><p>Auf Wunsch auch direkt im Chat: Die KI-App zeigt dir dieselben Angaben in einem Bestätigungsfenster. Das klappt nur, wenn sie solche Fenster unterstützt (in MCP „Elicitation“ genannt). Du schaltest es pro Postfach unter „Versand in der KI-App bestätigen“ ein. Mails mit Kopie oder Blindkopie bestätigst du immer in Sendwell.</p><p>Beides gehört zu Sendwell Pro. In Free kann die KI nur lesen.</p></details>
     <details><summary>Was ist MCP?</summary><p>Das Model Context Protocol ist ein offener Standard, über den KI-Assistenten wie Claude oder ChatGPT mit Apps zusammenarbeiten. Sendwell stellt deiner KI darüber genau die Werkzeuge bereit, die du freigibst.</p></details>
     <details><summary>Wann kommt Sendwell in den App Store?</summary><p>Wir testen gerade mit ersten Nutzern. Schreib uns an <a href="mailto:info@fivo-consulting.com">info@fivo-consulting.com</a>, wenn du dabei sein willst.</p></details>
   </div>
@@ -245,7 +247,7 @@
     <p>© 2026 FiVo GbR. Sendwell ist ein Produkt von <a href="https://fivo-consulting.com/">FIVO Digital Consulting</a>. Claude ist eine Marke von Anthropic, ChatGPT eine Marke von OpenAI. Gmail ist eine Marke von Google LLC.</p>
   </div>
 </footer>
-<script src="demo.js?v=mail3" defer></script>
+<script src="demo.js?v=pro3" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "902b2b3b7b0042868b82868c5c92287b"}'></script>
 </body>
 </html>

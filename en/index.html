@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css?v=mcp2">
-<link rel="stylesheet" href="../landing.css?v=pro2">
+<link rel="stylesheet" href="../landing.css?v=pro3">
 </head>
 <body class="landing">
 <a class="skip" href="#content">Skip to content</a>
@@ -204,15 +204,16 @@
         <tr><th scope="row">Emails</th><td>last 90 days</td><td>all, any time range</td></tr>
         <tr><th scope="row">Signatures, snooze, send later</th><td><span class="yes" role="img" aria-label="included">✓</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
         <tr><th scope="row">Calendar</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
-        <tr><th scope="row">Shared team calendar</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span> €4.99 per person per month</td></tr>
+        <tr><th scope="row">Shared team calendar</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span><small>€4.99 per person per month</small></td></tr>
         <tr><th scope="row">Email templates</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
         <tr><th scope="row">Reminders for missing replies</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
         <tr><th scope="row">AI connection on the Mac</th><td>read</td><td>read, organise, draft, send with approval</td></tr>
-        <tr><th scope="row">Confirm sending in the AI app</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span> Depends on the AI app</td></tr>
+        <tr><th scope="row">Confirm sending in the AI app<a class="fn" href="#fn-sending" aria-label="Footnote 1">1</a></th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
       </tbody>
     </table>
     <p class="caption">Pro is billed per person, including in teams. Subscribe and cancel with your Apple Account.</p>
     <p class="caption">For the AI connection, you link your own Claude or ChatGPT account via MCP.</p>
+    <p class="caption" id="fn-sending"><sup>1</sup> Emails from your AI are only sent once you confirm them. You confirm them in Sendwell, or right in the chat if your AI app can show a confirmation window. <a href="#confirm-sending">Learn more</a></p>
   </div>
 </section>
 
@@ -224,6 +225,7 @@
     <details><summary>Do I need an AI to use Sendwell?</summary><p>No. Sendwell is a complete mail app. The AI connection on the Mac is optional and you can turn it on and off at any time. No AI has access to Gmail mailboxes through Sendwell, <a href="#gmail">because of a Google requirement</a>.</p></details>
     <details><summary>Does my Mac need to be on?</summary><p>Only for the AI connection. It runs through Sendwell on your Mac, so the Mac must be on and Sendwell open. You can read and write your emails on the iPhone without a Mac.</p></details>
     <details><summary>Can the AI send emails without me?</summary><p>No. It can only ask to send. An email is only sent once you confirm it yourself.</p></details>
+    <details id="confirm-sending"><summary>Where do I confirm emails my AI wants to send?</summary><p>In Sendwell: you check the sender, recipient and text and confirm sending. This works with every connected AI app.</p><p>If you like, also right in the chat: the AI app shows you the same details in a confirmation window. This only works if it supports such windows (called “elicitation” in MCP). You turn it on for each mailbox under “Confirm sending in the AI app”. Emails with Cc or Bcc recipients are always confirmed in Sendwell.</p><p>Both are part of Sendwell Pro. On Free, the AI can only read.</p></details>
     <details><summary>What is MCP?</summary><p>The Model Context Protocol is an open standard that lets AI assistants such as Claude or ChatGPT work with apps. Sendwell uses it to give your AI exactly the tools you allow.</p></details>
     <details><summary>When will Sendwell be in the App Store?</summary><p>We are currently testing with our first users. Write to <a href="mailto:info@fivo-consulting.com">info@fivo-consulting.com</a> if you want to join.</p></details>
   </div>
@@ -245,7 +247,7 @@
     <p>© 2026 FiVo GbR. Sendwell is a product of <a href="https://fivo-consulting.com/">FIVO Digital Consulting</a>. Claude is a trademark of Anthropic, ChatGPT is a trademark of OpenAI. Gmail is a trademark of Google LLC.</p>
   </div>
 </footer>
-<script src="../demo.js?v=mail3" defer></script>
+<script src="../demo.js?v=pro3" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "902b2b3b7b0042868b82868c5c92287b"}'></script>
 </body>
 </html>
