@@ -59,7 +59,7 @@ More details in the <a href="imprint.html">legal notice</a>.</p>
 <p>A scheduled email waits on your device and goes from there directly to your email provider. While a scheduled email is waiting, Sendwell on the iPhone can read your mailbox credentials, for Gmail the stored Google sign-in or for Outlook the stored Microsoft sign-in, even while the device is locked. This ends as soon as no scheduled email is waiting and notifications are turned off.</p>
 
 <h3>Calendars on your device</h3>
-<p>If you allow it, Sendwell shows the calendars set up on your device, for example from iCloud or Google, and adds events to them when you ask it to. Sendwell only reads them on the device and does not transfer them to us. You can withdraw access at any time in the system settings.</p>
+<p>If you allow it, Sendwell shows the calendars set up on your device, for example from iCloud or Google, and adds events to them when you ask it to. Sendwell reads them on the device and does not transfer them to us. An AI app only receives events if you turn on “Read calendar” on your Mac, see “AI apps such as Claude (optional)”. You can withdraw access at any time in the system settings.</p>
 
 <h2>Your Sendwell account</h2>
 <p>You need a Sendwell account to sign in, to assign Sendwell Pro and to sync your mailbox list between your devices. We cannot provide the account without this data. For this purpose we process:</p>
@@ -132,15 +132,20 @@ More details in the <a href="imprint.html">legal notice</a>.</p>
 <p>The data travels directly between your device and Microsoft. Our server only holds the provider, address, display name and plain-text signature in your mailbox list, and events that you add to the team calendar from an email. We do not read your emails, do not use them for advertising and do not train AI models with them. AI apps only get access to an Outlook mailbox if you allow it for that mailbox. Microsoft’s privacy policy also applies, and for company accounts your organisation’s rules as well.</p>
 <p>You can withdraw access at any time: for personal accounts in your Microsoft account under the apps that can access your data, for company accounts under “My Apps” or through your administrator.</p>
 
-<h2>AI apps such as Claude or ChatGPT (optional)</h2>
-<p>On your Mac, you can connect your own AI app to Sendwell, for example Claude by Anthropic, ChatGPT by OpenAI or another app with MCP. The connection between the two programs only runs locally on your Mac. You decide for each mailbox what the AI apps may do. The permissions apply to all connected apps. Gmail mailboxes are excluded. Depending on your permissions, the AI app receives:</p>
+<h2>AI apps such as Claude (optional)</h2>
+<p>On your Mac, you can connect your own AI app to Sendwell, for example Claude by Anthropic or another app with MCP. The connection between the two programs only runs locally on your Mac. You decide for each mailbox what the AI apps may do. Templates and appearance apply to the whole app, so the “Set up” permission in one mailbox is enough for them. Calendars have their own switch, which is off at first. The permissions apply to all connected apps. Gmail mailboxes are excluded. Depending on your permissions, the AI app receives:</p>
 <ul>
-  <li>names or addresses of the mailboxes you allow,</li>
-  <li>sender, subject and date of up to 20 loaded emails from the inbox,</li>
-  <li>the text of a loaded email, up to 4,000 characters,</li>
+  <li>names or addresses of the mailboxes you allow, whether they load, and the names of custom folders,</li>
+  <li>sender, subject, date and read status of the loaded emails from the inbox, up to 500 per mailbox,</li>
+  <li>sender, recipient, subject and date of emails it finds by searching at your mail provider, including in other folders,</li>
+  <li>the text of individual emails, up to 4,000 characters each,</li>
+  <li>recipient, subject and time of scheduled emails and of emails you are waiting for a reply to,</li>
+  <li>a list of one month’s invoices and receipts with company, date, number, subject and file name, but not the files,</li>
+  <li>signature and display name of a mailbox, your templates and the appearance settings,</li>
+  <li>title, location, time and calendar name of events from the team calendar and from calendars on your Mac, even if other people added them. Google calendars and subscribed calendars are excluded,</li>
   <li>drafts that it writes for you, including the recipient and signature if you confirm sending in the AI app, and the sending status.</li>
 </ul>
-<p>On the Free plan, the AI app can only read. It may transfer what it retrieves to its provider for processing, to Anthropic for Claude and to OpenAI for ChatGPT, including to the USA. The provider’s privacy policy and your settings there apply. We do not receive this data.</p>
+<p>On the Free plan, the AI app can only read. It may transfer what it retrieves to its provider for processing, for example to Anthropic for Claude, including to the USA. The provider’s privacy policy and your settings there apply. We do not receive this data.</p>
 <p>The legal basis is your consent, given by setting up the connection and the permissions (Art. 6(1)(a) GDPR). You can revoke permissions in Sendwell or end the connection at any time. Revoking them does not remove content already transferred from your chats in the AI app.</p>
 
 <h2>Help and problem reports</h2>

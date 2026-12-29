@@ -58,7 +58,7 @@ Weitere Angaben im <a href="impressum.html">Impressum</a>.</p>
 <p>Eine geplante Mail wartet auf deinem Gerät und geht von dort direkt an deinen Mail-Anbieter. Solange eine geplante Mail wartet, kann Sendwell auf dem iPhone deine Postfach-Zugänge, bei Gmail die gespeicherte Google-Anmeldung, bei Outlook die gespeicherte Microsoft-Anmeldung, auch bei gesperrtem Gerät lesen. Das endet, sobald keine geplante Mail mehr wartet und Benachrichtigungen ausgeschaltet sind.</p>
 
 <h3>Kalender auf deinem Gerät</h3>
-<p>Wenn du es erlaubst, zeigt Sendwell die Kalender an, die auf deinem Gerät eingerichtet sind, zum Beispiel von iCloud oder Google, und trägt auf deinen Wunsch Termine dort ein. Sendwell liest sie nur auf dem Gerät und überträgt sie nicht an uns. Den Zugriff kannst du jederzeit in den Systemeinstellungen entziehen.</p>
+<p>Wenn du es erlaubst, zeigt Sendwell die Kalender an, die auf deinem Gerät eingerichtet sind, zum Beispiel von iCloud oder Google, und trägt auf deinen Wunsch Termine dort ein. Sendwell liest sie auf dem Gerät und überträgt sie nicht an uns. Eine KI-App bekommt Termine nur, wenn du auf dem Mac „Kalender lesen“ einschaltest, siehe „KI-Apps wie Claude (optional)“. Den Zugriff kannst du jederzeit in den Systemeinstellungen entziehen.</p>
 
 <h2>Dein Sendwell-Konto</h2>
 <p>Für die Anmeldung, die Zuordnung von Sendwell Pro und den Abgleich deiner Postfach-Liste zwischen deinen Geräten brauchst du ein Sendwell-Konto. Ohne diese Daten können wir das Konto nicht bereitstellen. Dafür verarbeiten wir:</p>
@@ -131,15 +131,20 @@ Weitere Angaben im <a href="impressum.html">Impressum</a>.</p>
 <p>Die Daten gehen direkt zwischen deinem Gerät und Microsoft hin und her. Auf unserem Server liegen nur Anbieter, Adresse, Anzeigename und Klartext-Signatur in deiner Postfach-Liste und Termine, die du aus einer Mail in den Teamkalender übernimmst. Wir lesen deine Mails nicht, nutzen sie nicht für Werbung und trainieren damit keine KI-Modelle. KI-Apps erhalten nur dann Zugriff auf ein Outlook-Postfach, wenn du es dafür freigibst. Es gelten zusätzlich die Datenschutzbestimmungen von Microsoft, bei Firmenkonten auch die Regeln deiner Organisation.</p>
 <p>Du kannst den Zugriff jederzeit entziehen, bei privaten Konten in deinem Microsoft-Konto unter den Apps mit Zugriff auf deine Daten, bei Firmenkonten unter „Meine Apps“ oder über euren Administrator.</p>
 
-<h2>KI-Apps wie Claude oder ChatGPT (optional)</h2>
-<p>Auf dem Mac kannst du eine eigene KI-App mit Sendwell verbinden, zum Beispiel Claude von Anthropic, ChatGPT von OpenAI oder eine andere App mit MCP. Die Verbindung zwischen beiden Programmen läuft nur lokal auf deinem Mac. Pro Postfach legst du fest, was die KI-Apps dürfen. Die Freigaben gelten für alle verbundenen Apps. Gmail-Postfächer sind davon ausgenommen. Je nach Freigabe erhält die KI-App:</p>
+<h2>KI-Apps wie Claude (optional)</h2>
+<p>Auf dem Mac kannst du eine eigene KI-App mit Sendwell verbinden, zum Beispiel Claude von Anthropic oder eine andere App mit MCP. Die Verbindung zwischen beiden Programmen läuft nur lokal auf deinem Mac. Pro Postfach legst du fest, was die KI-Apps dürfen. Vorlagen und Aussehen gelten für die ganze App, dafür reicht die Freigabe „Einrichten“ in einem Postfach. Für Kalender gibt es einen eigenen Schalter, der zuerst aus ist. Die Freigaben gelten für alle verbundenen Apps. Gmail-Postfächer sind davon ausgenommen. Je nach Freigabe erhält die KI-App:</p>
 <ul>
-  <li>Namen oder Adressen der freigegebenen Postfächer,</li>
-  <li>Absender, Betreff und Datum von bis zu 20 geladenen Mails aus dem Posteingang,</li>
-  <li>den Text einer geladenen Mail, bis zu 4.000 Zeichen,</li>
+  <li>Namen oder Adressen der freigegebenen Postfächer, ob sie laden, und die Namen eigener Ordner,</li>
+  <li>Absender, Betreff, Datum und Lesestatus der geladenen Mails aus dem Posteingang, bis zu 500 pro Postfach,</li>
+  <li>Absender, Empfänger, Betreff und Datum von Mails, die sie über die Suche bei deinem Mail-Anbieter findet, auch aus anderen Ordnern,</li>
+  <li>den Text einzelner Mails, jeweils bis zu 4.000 Zeichen,</li>
+  <li>Empfänger, Betreff und Zeitpunkt von geplanten Mails und von Mails, bei denen du auf eine Antwort wartest,</li>
+  <li>eine Liste der Rechnungen und Belege eines Monats mit Firma, Datum, Nummer, Betreff und Dateiname, aber nicht die Dateien,</li>
+  <li>Signatur und Anzeigename eines Postfachs, deine Vorlagen und die Einstellungen zum Aussehen,</li>
+  <li>Titel, Ort, Zeit und Kalendername von Terminen aus dem Teamkalender und aus Kalendern auf deinem Mac, auch wenn andere sie eingetragen haben. Google-Kalender und abonnierte Kalender sind ausgenommen,</li>
   <li>Entwürfe, die sie für dich schreibt, samt Empfänger und Signatur, wenn du den Versand in der KI-App bestätigst, und den Stand des Versands.</li>
 </ul>
-<p>Mit dem kostenlosen Tarif kann die KI-App nur lesen. Was sie abruft, kann sie zur Verarbeitung an ihren Anbieter übertragen, bei Claude an Anthropic und bei ChatGPT an OpenAI, auch in die USA. Dafür gelten die Datenschutzbestimmungen des Anbieters und deine Einstellungen dort. Wir erhalten diese Daten nicht.</p>
+<p>Mit dem kostenlosen Tarif kann die KI-App nur lesen. Was sie abruft, kann sie zur Verarbeitung an ihren Anbieter übertragen, bei Claude zum Beispiel an Anthropic, auch in die USA. Dafür gelten die Datenschutzbestimmungen des Anbieters und deine Einstellungen dort. Wir erhalten diese Daten nicht.</p>
 <p>Rechtsgrundlage ist deine Einwilligung durch das Einrichten und die Freigaben (Art. 6 Abs. 1 lit. a DSGVO). Du kannst Freigaben jederzeit in Sendwell widerrufen oder die Verbindung beenden. Bereits übermittelte Inhalte entfernt ein Widerruf nicht aus deinen Chats in der KI-App.</p>
 
 <h2>Hilfe und Fehlermeldungen</h2>
