@@ -127,6 +127,7 @@
 .facts div { padding: clamp(20px, 2.2vw, 28px); border-radius: 16px; background: var(--background); border: 1px solid var(--separator); }
 dt { font-weight: 600; font-size: 20px; letter-spacing: -0.01em; margin-bottom: 6px; }
 dd { margin: 0; color: var(--secondary); }
+.facts .wide { grid-column: 1 / -1; }
 @media (max-width: 960px) { .facts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 720px) { .scenes { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .scenes, .facts { gap: 12px; } .facts { grid-template-columns: 1fr; margin-top: 12px; } }
