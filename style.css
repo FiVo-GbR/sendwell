@@ -83,6 +83,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .foot nav a { padding-block: 10px; color: #fff; text-decoration: none; }
 .foot nav a:hover { text-decoration: underline; }
 .foot p { grid-column: 1 / -1; margin: 0; font-size: 14px; color: #D3B9BF; }
+.foot p a { color: inherit; }
 @media (max-width: 860px) { .foot .wrap { grid-template-columns: 1fr; } }
 
 /* Textseiten */
