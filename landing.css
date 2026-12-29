@@ -208,7 +208,8 @@ details summary::-webkit-details-marker { display: none; }
 .plans thead small { display: block; font-size: 15px; font-weight: 400; }
 .plans tr > :last-child { background: var(--background); border-inline: 2px solid var(--accent); font-weight: 500; }
 .plans thead tr > :last-child { border-radius: 18px 18px 0 0; border-top: 2px solid var(--accent); font-weight: 600; } .plans tbody tr:last-child > :last-child { border-radius: 0 0 18px 18px; border-bottom: 2px solid var(--accent); }
-.plans .none { color: var(--secondary); }
+@media (prefers-color-scheme: dark) { .calm { background: #1A1416; --separator: #3A3033; } .calm .plans tr > :last-child { background: #252022; } }
+.plans .none { color: var(--secondary); } .plans .yes { color: var(--accent); font-weight: 700; } .plans + .caption + .caption { margin-top: 4px; }
 @media (max-width: 720px) {
   .plans, .plans tbody { display: block; } .plans thead { display: block; }
   .plans tr { display: grid; grid-template-columns: 1fr 1.35fr; }
