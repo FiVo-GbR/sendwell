@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sendwell – All your mailboxes in one inbox, for iPhone and Mac</title>
-<meta name="description" content="Sendwell brings Gmail, Strato, IONOS, GMX, WEB.DE, T-Online and more mailboxes into one inbox for iPhone and Mac. On the Mac with Claude, ChatGPT or another AI app that may only do what you allow. No ads.">
+<meta name="description" content="Sendwell brings Gmail, Strato, IONOS, GMX, WEB.DE, T-Online and more mailboxes into one inbox for iPhone and Mac. On the Mac with Claude or another AI app with MCP that may only do what you allow. No ads.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://sendwell-app.com/en/">
@@ -165,16 +165,19 @@
       <li><b>Choose permissions per mailbox</b>Everything else stays off limits to the AI.</li>
     </ol>
     <div class="small-print">
-      <p>You connect ChatGPT for Mac and other apps with MCP by hand. <a href="support.html#ai">See how</a>.</p>
-      <p>You connect your own Claude or ChatGPT account via MCP. The AI app’s provider processes what it retrieves under its own privacy policy.</p>
+      <p>You connect other AI apps that support local MCP servers by hand. <a href="support.html#ai">See how</a>.</p>
+      <p>You use your own account with the AI app. The AI app’s provider processes what it retrieves under its own privacy policy.</p>
     </div>
-    <details class="tech"><summary>All MCP tools at a glance</summary>
+    <details class="tech"><summary>The MCP tools at a glance</summary>
       <dl>
-        <div><dt>Read</dt><dd>Mailboxes, sender, subject, date and text preview. <code>list_messages</code> <code>read_preview</code></dd></div>
-        <div><dt>Organise</dt><dd>Snooze messages and bring them back. <code>snooze_message</code></dd></div>
+        <div><dt>Read</dt><dd>Mailboxes and their status, emails, text preview and search. <code>list_messages</code> <code>search_messages</code> <code>read_preview</code></dd></div>
+        <div><dt>Organise</dt><dd>Snooze messages and keep track of open replies. <code>snooze_message</code> <code>list_waiting</code></dd></div>
+        <div><dt>Sort</dt><dd>Mark as read, pin, archive and move to folders. The AI can’t delete anything. <code>sort_messages</code></dd></div>
         <div><dt>Draft</dt><dd>Replies and new emails as local drafts. <code>draft_reply</code> <code>draft_new_message</code></dd></div>
         <div><dt>Send with confirmation</dt><dd>Only after your approval, including status. <code>request_send</code> <code>check_delivery</code></dd></div>
-        <div><dt>Signatures</dt><dd>Create a text or HTML signature for a mailbox. <code>create_signature</code></dd></div>
+        <div><dt>Set up</dt><dd>Signatures, display name, templates and appearance. <code>update_signature</code> <code>save_template</code> <code>change_settings</code></dd></div>
+        <div><dt>Receipts</dt><dd>List one month’s invoices and receipts. <code>list_receipts</code></dd></div>
+        <div><dt>Calendar</dt><dd>Read events and find free times, without Google calendars. <code>list_events</code> <code>find_free_times</code></dd></div>
       </dl>
     </details>
   </div>
@@ -210,12 +213,12 @@
         <tr><th scope="row">Reminders for missing replies</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
         <tr><th scope="row">Receipts from attachments</th><td>last 90 days</td><td>any time range</td></tr>
         <tr><th scope="row">Export receipts in bulk</th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
-        <tr><th scope="row">AI connection on the Mac</th><td>read</td><td>read, organise, draft, send with approval</td></tr>
+        <tr><th scope="row">AI connection on the Mac</th><td>read</td><td>read, sort, set up, draft, send with approval</td></tr>
         <tr><th scope="row">Confirm sending in the AI app<a class="fn" href="#fn-sending" aria-label="Footnote 1">1</a></th><td class="none"><span role="img" aria-label="not in Free">–</span></td><td><span class="yes" role="img" aria-label="included">✓</span></td></tr>
       </tbody>
     </table>
     <p class="caption">Pro is billed per person, including in teams. Subscribe and cancel with your Apple Account.</p>
-    <p class="caption">For the AI connection, you link your own Claude or ChatGPT account via MCP.</p>
+    <p class="caption">For the AI connection you need your own AI app with MCP, for example Claude Desktop.</p>
     <p class="caption" id="fn-sending"><sup>1</sup> Emails from your AI are only sent once you confirm them. You confirm them in Sendwell, or right in the chat if your AI app can show a confirmation window. <a href="#confirm-sending">Learn more</a></p>
   </div>
 </section>

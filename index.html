@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sendwell – Alle Postfächer in einer Inbox, für iPhone und Mac</title>
-<meta name="description" content="Sendwell bringt Gmail, Strato, IONOS, GMX, WEB.DE, T-Online und weitere Postfächer in eine Inbox für iPhone und Mac. Am Mac mit Claude, ChatGPT oder einer anderen KI-App, die nur darf, was du freigibst. Ohne Werbung.">
+<meta name="description" content="Sendwell bringt Gmail, Strato, IONOS, GMX, WEB.DE, T-Online und weitere Postfächer in eine Inbox für iPhone und Mac. Am Mac mit Claude oder einer anderen KI-App mit MCP, die nur darf, was du freigibst. Ohne Werbung.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://sendwell-app.com/">
@@ -165,16 +165,19 @@
       <li><b>Rechte pro Postfach wählen</b>Alles andere bleibt für die KI gesperrt.</li>
     </ol>
     <div class="small-print">
-      <p>ChatGPT für den Mac und andere Apps mit MCP verbindest du von Hand. <a href="support.html#ki">So geht’s</a>.</p>
-      <p>Du verbindest deinen eigenen Claude- oder ChatGPT-Account über MCP. Was die KI-App abruft, verarbeitet ihr Anbieter nach seinen eigenen Datenschutzbestimmungen.</p>
+      <p>Andere KI-Apps, die lokale MCP-Server unterstützen, verbindest du von Hand. <a href="support.html#ki">So geht’s</a>.</p>
+      <p>Du nutzt deinen eigenen Account bei der KI-App. Was die KI-App abruft, verarbeitet ihr Anbieter nach seinen eigenen Datenschutzbestimmungen.</p>
     </div>
-    <details class="tech"><summary>Alle MCP-Werkzeuge im Überblick</summary>
+    <details class="tech"><summary>Die MCP-Werkzeuge im Überblick</summary>
       <dl>
-        <div><dt>Lesen</dt><dd>Postfächer, Absender, Betreff, Datum und Textvorschau. <code>list_messages</code> <code>read_preview</code></dd></div>
-        <div><dt>Organisieren</dt><dd>Wiedervorlagen setzen und wieder aufheben. <code>snooze_message</code></dd></div>
+        <div><dt>Lesen</dt><dd>Postfächer und ihr Zustand, Mails, Textvorschau und Suche. <code>list_messages</code> <code>search_messages</code> <code>read_preview</code></dd></div>
+        <div><dt>Organisieren</dt><dd>Wiedervorlagen setzen und offene Antworten im Blick behalten. <code>snooze_message</code> <code>list_waiting</code></dd></div>
+        <div><dt>Sortieren</dt><dd>Als gelesen markieren, anheften, archivieren und in Ordner verschieben. Löschen kann die KI nichts. <code>sort_messages</code></dd></div>
         <div><dt>Entwerfen</dt><dd>Antworten und neue Mails als lokale Entwürfe. <code>draft_reply</code> <code>draft_new_message</code></dd></div>
         <div><dt>Senden mit Bestätigung</dt><dd>Nur nach deiner Freigabe, Status inklusive. <code>request_send</code> <code>check_delivery</code></dd></div>
-        <div><dt>Signaturen</dt><dd>Text- oder HTML-Signatur für ein Postfach anlegen. <code>create_signature</code></dd></div>
+        <div><dt>Einrichten</dt><dd>Signaturen, Anzeigename, Vorlagen und Aussehen. <code>update_signature</code> <code>save_template</code> <code>change_settings</code></dd></div>
+        <div><dt>Belege</dt><dd>Rechnungen und Belege eines Monats auflisten. <code>list_receipts</code></dd></div>
+        <div><dt>Kalender</dt><dd>Termine lesen und freie Zeiten finden, ohne Google-Kalender. <code>list_events</code> <code>find_free_times</code></dd></div>
       </dl>
     </details>
   </div>
@@ -210,12 +213,12 @@
         <tr><th scope="row">Erinnerungen bei fehlender Antwort</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
         <tr><th scope="row">Belege aus Anhängen</th><td>letzte 90 Tage</td><td>Zeitraum frei wählbar</td></tr>
         <tr><th scope="row">Belege gesammelt exportieren</th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
-        <tr><th scope="row">KI-Anbindung am Mac</th><td>lesen</td><td>lesen, sortieren, entwerfen, senden nach Freigabe</td></tr>
+        <tr><th scope="row">KI-Anbindung am Mac</th><td>lesen</td><td>lesen, sortieren, einrichten, entwerfen, senden nach Freigabe</td></tr>
         <tr><th scope="row">Versand in der KI-App bestätigen<a class="fn" href="#fn-versand" aria-label="Fußnote 1">1</a></th><td class="none"><span role="img" aria-label="nicht in Free">–</span></td><td><span class="yes" role="img" aria-label="enthalten">✓</span></td></tr>
       </tbody>
     </table>
     <p class="caption">Pro wird pro Person abgerechnet, auch im Team. Abschluss und Kündigung über deine Apple-ID.</p>
-    <p class="caption">Für die KI-Anbindung verbindest du deinen eigenen Claude- oder ChatGPT-Account über MCP.</p>
+    <p class="caption">Für die KI-Anbindung brauchst du eine eigene KI-App mit MCP, zum Beispiel Claude Desktop.</p>
     <p class="caption" id="fn-versand"><sup>1</sup> Mails deiner KI gehen nur mit deiner Bestätigung raus. Du bestätigst sie in Sendwell oder direkt im Chat, wenn deine KI-App ein Bestätigungsfenster anzeigen kann. <a href="#versand-bestaetigen">Mehr dazu</a></p>
   </div>
 </section>
