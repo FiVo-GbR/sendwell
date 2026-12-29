@@ -200,22 +200,21 @@ details summary::-webkit-details-marker { display: none; }
 }
 
 /* Tarife */
-.plans { width: 100%; margin-top: 44px; border-collapse: collapse; }
+.plans { width: 100%; margin-top: 44px; border-collapse: separate; border-spacing: 0; }
 .plans th, .plans td { padding: 18px 24px; text-align: left; vertical-align: top; width: 32%; border-bottom: 1px solid var(--separator); }
 .plans tbody th { padding-left: 0; font-weight: 600; width: auto; }
 .plans thead th { font-size: 20px; padding-top: 26px; }
 .plans thead span { display: block; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; letter-spacing: -0.02em; }
 .plans thead small { display: block; font-size: 15px; font-weight: 400; }
-.plans tr > :last-child { background: var(--wine); color: #fff; border-color: #54303B; }
-.plans thead tr > :last-child { border-radius: 18px 18px 0 0; } .plans tbody tr:last-child > :last-child { border-radius: 0 0 18px 18px; border-bottom: 0; }
+.plans tr > :last-child { background: var(--background); border-inline: 2px solid var(--accent); font-weight: 500; }
+.plans thead tr > :last-child { border-radius: 18px 18px 0 0; border-top: 2px solid var(--accent); font-weight: 600; } .plans tbody tr:last-child > :last-child { border-radius: 0 0 18px 18px; border-bottom: 2px solid var(--accent); }
 .plans .none { color: var(--secondary); }
-@media (prefers-color-scheme: dark) { .plans tr > :last-child { background: #4A1B29; } }
 @media (max-width: 720px) {
   .plans, .plans tbody { display: block; } .plans thead { display: block; }
   .plans tr { display: grid; grid-template-columns: 1fr 1.35fr; }
   .plans thead td { display: none; }
   .plans th, .plans td { width: auto; padding: 4px 16px 16px; }
-  .plans thead th { padding-top: 20px; border: 0; }
+  .plans thead th { padding-top: 20px; border-bottom: 0; }
   .plans thead th:first-of-type { padding-left: 0; }
   .plans tbody th { grid-column: 1; padding: 14px 16px 2px 0; border: 0; font-size: 15px; color: var(--secondary); font-weight: 400; background: none; }
   .plans tbody td { font-weight: 600; } .plans tbody td:nth-child(2) { grid-area: 2 / 1; padding-left: 0; }
